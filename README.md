@@ -3,7 +3,7 @@
 Status:
 - Part 1 (dense transpose) is complete; see `part1/analysis.md` and `plots/plot-part1.pdf`.
 - Part 2 (sparse CSR transpose) is complete; see `part2/analysis.md` and `plots/plot-part2.pdf`.
-- Part 3 (autotuning) is implemented and tested locally; ece000 tuning and measurements are pending.
+- Part 3 (autotuning) is complete; see `part3/analysis.md` and `plots/plot-part3.pdf`.
 
 ## Part 1 — build and test
 
