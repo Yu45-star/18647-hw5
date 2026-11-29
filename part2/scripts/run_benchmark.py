@@ -28,6 +28,7 @@ import datetime as dt
 import importlib.util
 import os
 import random
+import resource
 import shutil
 import socket
 import subprocess
@@ -54,17 +55,17 @@ MODE_DEFAULTS = {
     #          sizes                              densities          rounds repeats target warmup
     "smoke":   ([64, 256],                        [0.01],            1,     2,      5.0,   1),
     "pilot":   ([128, 512, 1024, 2048],           [0.01],            2,     3,      20.0,  1),
-    # final/density: 5 rounds x 2 samples, so each configuration is measured in 5
-    # separate processes (the first final run showed per-process 2x shifts).
-    "final":   ([128, 256, 512, 1024, 2048, 4096], [0.01],           5,     2,      20.0,  2),
-    "density": ([256, 512, 1024],                 [0.001, 0.05],     5,     2,      20.0,  2),
+    # final/density: 8 rounds x 2 samples, so each configuration is measured in 8
+    # separate processes (earlier runs showed per-process 2x shifts; see cpu_share).
+    "final":   ([128, 256, 512, 1024, 2048, 4096], [0.01],           8,     2,      20.0,  2),
+    "density": ([256, 512, 1024],                 [0.001, 0.05],     8,     2,      20.0,  2),
 }
 
 CPP_COLUMNS = ["method", "n", "density_requested", "nnz", "density_actual", "seed", "input_hash",
                "threads", "warmup", "sample", "batch_count", "elapsed_seconds",
-               "time_per_call_seconds", "effective_bytes", "bandwidth_gbps", "correct", "output_hash"]
+               "time_per_call_seconds", "effective_bytes", "bandwidth_gbps", "correct", "output_hash", "cpu_share"]
 RAW_COLUMNS = (["run_id", "host", "phase", "round", "order_seed", "series", "variant", "compiler",
-                "kernel_flags", "cpu_affinity", "max_threads_observed", "sibling_busy"] + CPP_COLUMNS)
+                "kernel_flags", "cpu_affinity", "max_threads_observed", "sibling_busy", "invol_ctx_switches"] + CPP_COLUMNS)
 COL = {name: i for i, name in enumerate(CPP_COLUMNS)}
 
 
@@ -118,7 +119,7 @@ def sibling_busy(cpus: List[int], before, after) -> str:
     return f"{sum(fr) / len(fr):.3f}" if fr else ""
 
 
-def run_job(job: Job, args) -> Tuple[List[List[str]], int, str, int, str]:
+def run_job(job: Job, args) -> Tuple[List[List[str]], int, str, int, str, str]:
     cmd = [str(job.variant.binary), "--size", str(job.n), "--density", repr(job.density),
            "--seed", str(args.matrix_seed), "--warmup", str(args.warmup),
            "--repeats", str(args.repeats), "--target-ms", str(args.target_ms),
@@ -131,6 +132,7 @@ def run_job(job: Job, args) -> Tuple[List[List[str]], int, str, int, str]:
     if job.threads > 1:
         env.update({"OMP_PROC_BIND": "close", "OMP_PLACES": "cores"})
     stat_before = _cpu_times() if is_linux() else {}
+    ru0 = resource.getrusage(resource.RUSAGE_CHILDREN)
     proc = subprocess.Popen(cmd, cwd=ROOT, env=env, stdout=subprocess.PIPE,
                             stderr=subprocess.PIPE, universal_newlines=True)
     max_threads = 0
@@ -150,10 +152,14 @@ def run_job(job: Job, args) -> Tuple[List[List[str]], int, str, int, str]:
         time.sleep(0.02)
     out, err = proc.communicate()
     busy = sibling_busy(job.cpus, stat_before, _cpu_times()) if is_linux() else ""
+    # Involuntary context switches of the child: preemption by other processes.
+    # (Per-sample CPU share is measured inside the harness: column cpu_share.)
+    ru1 = resource.getrusage(resource.RUSAGE_CHILDREN)
+    nivcsw = str(ru1.ru_nivcsw - ru0.ru_nivcsw)
     rows = [r for r in csv.reader(out.splitlines())
             if len(r) == len(CPP_COLUMNS) and r[0] != "method"]
     code = proc.returncode if proc.returncode is not None else -9
-    return rows, code, err, max_threads, busy
+    return rows, code, err, max_threads, busy, nivcsw
 
 
 def latest_selection() -> Optional[Path]:
@@ -339,14 +345,14 @@ def main() -> int:
             for k, job in enumerate(order):
                 aff = ",".join(map(str, job.cpus)) or "unpinned"
                 t0 = time.time()
-                rows, code, err, maxthr, busy = run_job(job, args)
+                rows, code, err, maxthr, busy, nivcsw = run_job(job, args)
                 err_fh.write(f"### round={rnd} {job.label} n={job.n} d={job.density} cpus={aff} exit={code}\n{err}\n")
                 ok = (code == 0 and len(rows) == args.repeats
                       and all(r[COL["correct"]] == "1" for r in rows))
                 for r in rows:
                     raw.writerow([stamp, host, args.mode, rnd, args.seed, job.series, job.variant.id,
                                   job.variant.compiler, job.variant.kflags, aff,
-                                  maxthr if is_linux() else "", busy] + r)
+                                  maxthr if is_linux() else "", busy, nivcsw] + r)
                 raw_fh.flush()
                 if not ok:
                     failures += 1
@@ -358,7 +364,7 @@ def main() -> int:
                 med_bw = sorted(float(r[COL["bandwidth_gbps"]]) for r in rows)[len(rows) // 2] if rows else float("nan")
                 log(f"r{rnd} [{k + 1}/{len(order)}] {job.label:18s} n={job.n:<5d} d={job.density:<6g} "
                     f"{'OK ' if ok else 'FAIL'} {med_t * 1e3:10.4f} ms/call {med_bw:10.5f} GB/s "
-                    f"({time.time() - t0:5.1f}s, max threads {maxthr}, sibling busy {busy or 'n/a'})")
+                    f"({time.time() - t0:5.1f}s, max threads {maxthr}, cpu share {min((float(r[COL['cpu_share']]) for r in rows), default=float('nan')):.2f}, invol cs {nivcsw})")
             load_fh.write(f"round {rnd} end:   {sh('uptime')}\n")
 
     problems = hash_check(raw_path)

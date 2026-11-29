@@ -9,6 +9,7 @@
 #include <algorithm>
 #include <chrono>
 #include <cstdint>
+#include <ctime>
 #include <vector>
 
 namespace bench {
@@ -21,8 +22,14 @@ inline void clobber_memory() {
 #endif
 }
 
-// Sum of individually timed run() intervals over `batch` calls.
-inline double timed_batch(TransposeBackend& b, std::uint64_t batch) {
+// Sum of individually timed run() intervals over `batch` calls. If cpu_share is
+// given, it receives (process CPU time) / (wall time x threads) over the whole
+// batch: ~1 when the process ran uncontended, ~0.5 when another runnable process
+// time-sliced the same CPU (the wall-clock sample then includes waiting).
+inline double timed_batch(TransposeBackend& b, std::uint64_t batch, double* cpu_share = nullptr,
+                          int threads = 1) {
+    const std::clock_t c0 = std::clock();
+    const auto w0 = Clock::now();
     double total = 0.0;
     for (std::uint64_t i = 0; i < batch; ++i) {
         b.release();                                   // untimed
@@ -34,6 +41,11 @@ inline double timed_batch(TransposeBackend& b, std::uint64_t batch) {
         total += std::chrono::duration<double>(t1 - t0).count();
     }
     b.release();
+    if (cpu_share) {
+        const double wall = std::chrono::duration<double>(Clock::now() - w0).count();
+        const double cpu = static_cast<double>(std::clock() - c0) / CLOCKS_PER_SEC;
+        *cpu_share = wall > 0.0 ? cpu / (wall * std::max(1, threads)) : 0.0;
+    }
     return total;
 }
 

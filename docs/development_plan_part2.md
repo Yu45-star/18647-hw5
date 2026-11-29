@@ -176,3 +176,17 @@ Where these conflict with earlier sections, they take precedence.
     - **Change.** `final` and `density` now run 5 rounds × 2 samples, so each configuration is measured in 5 separate processes. The driver also records `sibling_busy`, the busy fraction of the pinned CPUs' SMT siblings during each job, read from `/proc/stat`.
     - **Analysis.** `analyze.py final` writes `contention.csv`, which compares median times with the sibling busy and with it idle. This is a diagnostic only: every sample still enters the medians and the plot.
     - **Data.** `final_20261129_115448` and `density_20261129_115711` are kept as evidence of the issue. The re-run supersedes them for the plot.
+11. **Contention diagnosis and a pre-declared exclusion rule (after `final_20261129_120234`).**
+    - **What the 5×2 re-run showed.**
+      - Within a process, samples still agreed closely. Between processes, the same configuration still shifted by almost exactly 2.0×, at N = 128–2048 and for every method, including MKL. At N = 1024, MKL measured 93 µs in some processes and 216 µs in others.
+      - The SMT-sibling hypothesis is not supported: siblings were at most 25% busy in all but 2 of the samples.
+    - **New hypothesis.** Another user's runnable process was scheduled on the *same* pinned CPU, and time slicing halved our share. `taskset` restricts where our process runs; it does not reserve the CPU.
+    - **Instrumentation.**
+      - The harness now prints a per-sample `cpu_share` column: process CPU time (`std::clock`) divided by wall time × threads, measured over each sample's batch.
+      - A local check behaved as expected. Without contention every sample read about 0.997–0.999. With 16 CPU hogs on 8 cores, one sample dropped to 0.74 and was about 1.7× slower. Other slowed samples kept a share of about 0.98, so `cpu_share` detects time slicing but not every kind of interference.
+      - The driver also records `invol_ctx_switches` per job.
+    - **Rule, declared before the next run.**
+      - A serial sample with `cpu_share < 0.9` was time-sliced, so its wall-clock time includes waiting. It is excluded from the plotted medians (`summary.csv`).
+      - All samples stay in `raw.csv` and in `summary_all.csv`. `contention_rule.csv` lists the excluded counts.
+      - A configuration with fewer than 4 remaining samples keeps all of its samples and prints a warning.
+    - **Rounds.** `final` and `density` use 8 rounds × 2 samples.

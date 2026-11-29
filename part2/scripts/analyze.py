@@ -24,6 +24,14 @@ PLOTS = ROOT / "plots"
 AUTOPAR_ID = "gcc_auto_parallel"
 PRIMARY_DENSITY = 0.01
 TIE_TOLERANCE = 0.01   # same rule as Part 1: within 1% => fewer flags; baseline excluded
+# Pre-declared contention rule (docs/development_plan_part2.md, amendment 11):
+# a serial process whose CPU time / wall time < MIN_CPU_SHARE was time-sliced with
+# another process on its pinned CPU, so its wall-clock samples include waiting.
+# Such samples are excluded from the plotted medians (kept in raw.csv and in
+# summary_all.csv). A configuration keeps all its samples if fewer than
+# MIN_KEPT_SAMPLES would remain.
+MIN_CPU_SHARE = 0.9
+MIN_KEPT_SAMPLES = 4
 
 
 def load_raw(run_dir: Path) -> pd.DataFrame:
@@ -62,6 +70,8 @@ def summarize(df: pd.DataFrame) -> pd.DataFrame:
     extra = {}
     if "sibling_busy" in df.columns:   # recorded since the second final run
         extra["mean_sibling_busy"] = ("sibling_busy", "mean")
+    if "cpu_share" in df.columns:      # recorded since the third final run
+        extra["min_cpu_share"] = ("cpu_share", "min")
     s = df.groupby(keys, sort=True, dropna=False).agg(**extra,
         samples=("bandwidth_gbps", "size"),
         median_time_s=("time_per_call_seconds", "median"),
@@ -180,7 +190,9 @@ def cmd_final(run_dir: Path, out_pdf: Path, logy: bool, cpu_label: str) -> None:
     import matplotlib.pyplot as plt
     from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
 
-    df = load_raw(run_dir)
+    df_all = load_raw(run_dir)
+    summarize(df_all).to_csv(run_dir / "summary_all.csv", index=False)
+    df = apply_contention_rule(df_all, run_dir)
     summ = summarize(df)
     summ.to_csv(run_dir / "summary.csv", index=False)
     main = summ[(summ["series"] == "main") & (summ["density_requested"] == PRIMARY_DENSITY)].copy()
@@ -230,19 +242,45 @@ def cmd_final(run_dir: Path, out_pdf: Path, logy: bool, cpu_label: str) -> None:
     for side in ("top", "right"):
         ax.spines[side].set_visible(False)
     nsamp = int(main["samples"].min())
+    rule = "cpu_share" in df_all.columns and not df_all["cpu_share"].isna().all()
     fig.text(0.01, 0.97, "Sparse Matrix Transpose (CSR, double, 32-bit indices)",
              fontsize=20, fontweight="bold", ha="left", va="top")
-    fig.text(0.01, 0.915, f"Median of {nsamp} samples, min-max bars. {cpu_label}.\n"
+    fig.text(0.01, 0.915, (f"Median of >= {nsamp} samples per point (serial time-sliced processes excluded), min-max bars. "
+              if rule else f"Median of {nsamp} samples, min-max bars. ") + f"{cpu_label}.\n"
              "Effective bytes per transpose = 2 x (12 nnz + 4 (N+1)) (one CSR read + one CSR written).",
              fontsize=12, color="#7f7f7f", ha="left", va="top", linespacing=1.4)
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=2, fontsize=10, frameon=False)
     fig.tight_layout(rect=(0, 0, 1, 0.85))
     fig.savefig(out_pdf)
-    contention_table(df, run_dir)
+    contention_table(df_all, run_dir)
     cols = ["method", "n", "nnz", "samples", "median_time_s", "median_gbps", "min_gbps", "max_gbps",
             "speedup_vs_" + base, "max_threads_observed"]
     print(main[cols].to_string(index=False))
     print(f"\nwrote {run_dir / 'summary.csv'}\nwrote {out_pdf}\nwrote {data_csv}")
+
+
+def apply_contention_rule(df: pd.DataFrame, run_dir: Path) -> pd.DataFrame:
+    """Drop serial samples from time-sliced processes (see MIN_CPU_SHARE)."""
+    if "cpu_share" not in df.columns or df["cpu_share"].isna().all():
+        print("(no cpu_share data: contention rule not applied)")
+        return df
+    keys = ["series", "method", "n", "density_requested"]
+    contended = (df["threads"] == 1) & (df["cpu_share"] < MIN_CPU_SHARE)
+    kept_per_group = (~contended).groupby([df[k] for k in keys]).transform("sum")
+    fallback = kept_per_group < MIN_KEPT_SAMPLES
+    keep = ~contended | fallback
+    rep = df.assign(contended=contended, fallback=fallback).groupby(keys).agg(
+        samples=("contended", "size"), contended_samples=("contended", "sum"),
+        fallback_all_samples=("fallback", "any"), min_cpu_share=("cpu_share", "min"),
+        max_cpu_share=("cpu_share", "max")).reset_index()
+    rep.to_csv(run_dir / "contention_rule.csv", index=False)
+    total = int(contended.sum())
+    print(f"contention rule: cpu_share < {MIN_CPU_SHARE} on {total} of {int((df['threads'] == 1).sum())} "
+          f"serial samples -> excluded from plotted medians; wrote {run_dir / 'contention_rule.csv'}")
+    for _, r in rep[rep["fallback_all_samples"]].iterrows():
+        print(f"warning: {r['method']} n={r['n']} d={r['density_requested']}: fewer than "
+              f"{MIN_KEPT_SAMPLES} uncontended samples; all samples kept", file=sys.stderr)
+    return df[keep].copy()
 
 
 def contention_table(df: pd.DataFrame, run_dir: Path, threshold: float = 0.25) -> None:
@@ -265,8 +303,9 @@ def contention_table(df: pd.DataFrame, run_dir: Path, threshold: float = 0.25) -
 
 
 def cmd_density(run_dir: Path) -> None:
-    df = load_raw(run_dir)
-    summ = summarize(df)
+    df_all = load_raw(run_dir)
+    summarize(df_all).to_csv(run_dir / "summary_all.csv", index=False)
+    summ = summarize(apply_contention_rule(df_all, run_dir))
     summ.to_csv(run_dir / "summary.csv", index=False)
     base = baseline_of(summ["method"])
     cols = ["method", "density_requested", "n", "nnz", "median_time_s", "median_gbps", "speedup_vs_" + base]

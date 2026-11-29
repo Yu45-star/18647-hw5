@@ -267,9 +267,14 @@ int run_benchmark(const Options& o, TransposeBackend& b) {
 
     bench::timed_batch(b, o.warmup);
     const std::uint64_t batch = bench::calibrate(b, o.target_ms * 1e-3);
-    std::vector<double> samples;
+    std::vector<double> samples, shares;
     samples.reserve(o.repeats);
-    for (std::uint64_t r = 0; r < o.repeats; ++r) samples.push_back(bench::timed_batch(b, batch));
+    shares.reserve(o.repeats);
+    for (std::uint64_t r = 0; r < o.repeats; ++r) {
+        double share = 0.0;
+        samples.push_back(bench::timed_batch(b, batch, &share, o.threads));
+        shares.push_back(share);
+    }
 
     got = checked_call(b);
     const bool correct = csr::equal(expect, got);
@@ -279,16 +284,16 @@ int run_benchmark(const Options& o, TransposeBackend& b) {
     if (o.header) {
         std::printf("method,n,density_requested,nnz,density_actual,seed,input_hash,threads,warmup,sample,"
                     "batch_count,elapsed_seconds,time_per_call_seconds,effective_bytes,bandwidth_gbps,"
-                    "correct,output_hash\n");
+                    "correct,output_hash,cpu_share\n");
     }
     for (std::size_t r = 0; r < samples.size(); ++r) {
         const double per_call = samples[r] / static_cast<double>(batch);
-        std::printf("%s,%d,%.6g,%lld,%.9g,%llu,%s,%d,%llu,%zu,%llu,%.9e,%.9e,%.0f,%.9g,%d,%s\n",
+        std::printf("%s,%d,%.6g,%lld,%.9g,%llu,%s,%d,%llu,%zu,%llu,%.9e,%.9e,%.0f,%.9g,%d,%s,%.4f\n",
                     o.method.c_str(), a.n, o.density, static_cast<long long>(nnz), density_actual,
                     static_cast<unsigned long long>(o.seed), in_hash.c_str(), o.threads,
                     static_cast<unsigned long long>(o.warmup), r, static_cast<unsigned long long>(batch),
                     samples[r], per_call, bytes, bench::gbps(bytes, per_call), correct ? 1 : 0,
-                    out_hash.c_str());
+                    out_hash.c_str(), shares[r]);
     }
     std::fflush(stdout);
     std::fprintf(stderr, "# post-timing diagnostics: %s\n", b.diagnostics().c_str());
