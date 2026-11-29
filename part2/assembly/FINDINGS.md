@@ -66,13 +66,23 @@ This matches the pilot at N=2048: 127 ms per call for `-O2 -march=native` and `-
 
 - `gcc_auto_parallel.s` contains **no** `GOMP_parallel` call. No variant's assembly contains one (`grep -l GOMP_parallel part2/assembly/*.s` returns nothing), and at run time at most 1 thread was observed.
 - The `c` loop carries the dependence `pos`: each output row begins where the previous one ended. So the outer loop is not independent, and GCC's parloops pass does not parallelize it. The inner loops have the same dependence.
-- The function body of `gcc_auto_parallel.s` is instruction-for-instruction the same as `gcc_o2_native.s`, apart from the operand order of one `cmpq`. Yet the pilot measured it at about 2× slower (N=1024: 29 ms against 14.6 ms, in both rounds).
-  - Hypothesis: the same instructions sit at a different alignment within the 32-byte fetch and decoded-uop-cache windows, which matters for a tight two-branch loop.
-  - To verify: compare the loop addresses with `objdump -d`. Pending.
+- `gcc_auto_parallel.s` and `gcc_o2_native.s` are identical, including every `.p2align` directive, apart from the operand order of one `cmpq`. The instruction lengths are the same, so the layout inside the object file is the same too. An earlier hypothesis blamed a different code alignment; this rules out that hypothesis at the object-file level.
+- In the pilot, `gcc_auto_parallel` was nonetheless about 2× slower than `gcc_o2_native` at N=1024. Its only build difference is the link step: it links libgomp because of `-ftree-parallelize-loops`, which can move the function to a different place in the final executable.
+- The first final run then showed per-process timing shifts of about 2× for *every* serial method (see the run notes in `part2/analysis.md`). So this gap is not attributed to code generation. The `-O3 -march=native` kernel that `gcc_auto_parallel` contains behaves like the other GCC `-O2/-O3` variants.
 
-## 4. Clang
+## 4. Clang: unrolling removes most taken branches
 
-Clang 20 unrolls the `k` loop by 4 and is the fastest compiler on the larger pilot sizes (`clang_unroll`, about 1.4× over GCC `-O1` at N=512 and 2048). At N=128 it is slower (about 0.63×). The hot loop of `clang_unroll.s` has not been inspected yet. Pending.
+`clang_unroll.s` (the same structure as `clang_native`) unrolls the `k` loop by 4 and lays it out so that a non-match **falls through**:
+
+```asm
+.LBB0_10:  movl 0(%rdx,%r12,4),%edi ; cmpq %rdi,%r14 ; je .LBB0_11   # match -> store block
+           movl 4(%rdx,%r12,4),%edi ; cmpq %rdi,%r14 ; je .LBB0_13
+.LBB0_14:  movl 8(%rdx,%r12,4),%edi ; cmpq %rdi,%r14 ; je .LBB0_15
+.LBB0_16:  movl 12(%rdx,%r12,4),%edi; cmpq %rdi,%r14 ; jne .LBB0_18  # taken once per 4
+.LBB0_18:  addq $4,%r12 ; cmpq %r12,%r13 ; je .LBB0_19                # row done?
+```
+
+When no element matches, 4 elements cost one taken branch, against 4 for GCC `-O1` and 8 for GCC `-O2/-O3`. That is consistent with Clang being the fastest compiler when rows are long. When rows are short the unrolled body rarely runs: at N=128 and 1% density, rows hold about 1.3 entries on average, so most work goes through the remainder loop (`.LBB0_6`) and the trip-count setup. That is consistent with Clang being slower than GCC `-O1` at N=128 (about 0.5–0.6×).
 
 ## 5. Intel MKL (for comparison; library code, not compiled here)
 

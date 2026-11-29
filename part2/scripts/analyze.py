@@ -59,7 +59,10 @@ def load_raw(run_dir: Path) -> pd.DataFrame:
 def summarize(df: pd.DataFrame) -> pd.DataFrame:
     keys = ["series", "method", "variant", "compiler", "kernel_flags", "threads", "n",
             "density_requested", "nnz", "density_actual"]
-    s = df.groupby(keys, sort=True, dropna=False).agg(
+    extra = {}
+    if "sibling_busy" in df.columns:   # recorded since the second final run
+        extra["mean_sibling_busy"] = ("sibling_busy", "mean")
+    s = df.groupby(keys, sort=True, dropna=False).agg(**extra,
         samples=("bandwidth_gbps", "size"),
         median_time_s=("time_per_call_seconds", "median"),
         median_gbps=("bandwidth_gbps", "median"),
@@ -235,10 +238,30 @@ def cmd_final(run_dir: Path, out_pdf: Path, logy: bool, cpu_label: str) -> None:
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=2, fontsize=10, frameon=False)
     fig.tight_layout(rect=(0, 0, 1, 0.85))
     fig.savefig(out_pdf)
+    contention_table(df, run_dir)
     cols = ["method", "n", "nnz", "samples", "median_time_s", "median_gbps", "min_gbps", "max_gbps",
             "speedup_vs_" + base, "max_threads_observed"]
     print(main[cols].to_string(index=False))
     print(f"\nwrote {run_dir / 'summary.csv'}\nwrote {out_pdf}\nwrote {data_csv}")
+
+
+def contention_table(df: pd.DataFrame, run_dir: Path, threshold: float = 0.25) -> None:
+    """Serial samples split by SMT-sibling load (other users sharing our core).
+    Diagnostic only: no sample is excluded from the summary or the plot."""
+    if "sibling_busy" not in df.columns or df["sibling_busy"].isna().all():
+        print("(no sibling_busy data in this run)")
+        return
+    d = df[(df["threads"] == 1) & df["sibling_busy"].notna()].copy()
+    d["sibling"] = (d["sibling_busy"] >= threshold).map({True: "busy", False: "idle"})
+    t = d.pivot_table(index=["method", "n"], columns="sibling", values="time_per_call_seconds",
+                      aggfunc=["median", "count"])
+    t.columns = [f"{a}_time_s_sibling_{b}" if a == "median" else f"samples_sibling_{b}" for a, b in t.columns]
+    if "median_time_s_sibling_busy" in t and "median_time_s_sibling_idle" in t:
+        t["busy_over_idle"] = t["median_time_s_sibling_busy"] / t["median_time_s_sibling_idle"]
+    t.to_csv(run_dir / "contention.csv")
+    print(f"\nSMT-sibling contention (serial jobs; busy = sibling >= {threshold:.0%} busy):")
+    print(t.round(6).to_string())
+    print(f"wrote {run_dir / 'contention.csv'}")
 
 
 def cmd_density(run_dir: Path) -> None:

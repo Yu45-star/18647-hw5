@@ -170,3 +170,9 @@ Where these conflict with earlier sections, they take precedence.
    - **Revised protocol.** Each timed call runs `convert_csr(TRANSPOSE)` plus `export_csr` on a freshly created input handle. Between calls, outside timing, the output handle is destroyed and the input handle is destroyed and re-created; `create_csr` only records array pointers. Including export in the timed interval guards against a conversion that defers its work until export.
    - **Data handling.** The MKL rows of that pilot are invalid and are not used for any conclusion. Its compiler-variant rows are unaffected.
    - **nnz = 0.** MKL 2025.0.1 returns status 2 (`SPARSE_STATUS_ALLOC_FAILED`) from `convert_csr` when nnz = 0. The test suite reports this as SKIP; the primary sweep never has nnz = 0.
+10. **Final-run protocol revision (after `final_20261129_115448`).**
+    - **Observation.** Within each job the samples agreed to within a few percent, but the same configuration shifted by about 2× between the two rounds, i.e. between processes. For example, `gcc_o1` at N=512 took 3.85 ms per call in one round and 1.60 ms in the other. The pilot had shown no such shifts.
+    - **Hypothesis.** Other users' work ran on the SMT sibling of the pinned CPU and shared its physical core. This has not been verified.
+    - **Change.** `final` and `density` now run 5 rounds × 2 samples, so each configuration is measured in 5 separate processes. The driver also records `sibling_busy`, the busy fraction of the pinned CPUs' SMT siblings during each job, read from `/proc/stat`.
+    - **Analysis.** `analyze.py final` writes `contention.csv`, which compares median times with the sibling busy and with it idle. This is a diagnostic only: every sample still enters the medians and the plot.
+    - **Data.** `final_20261129_115448` and `density_20261129_115711` are kept as evidence of the issue. The re-run supersedes them for the plot.
