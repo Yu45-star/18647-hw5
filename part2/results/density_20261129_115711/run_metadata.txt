@@ -1,0 +1,160 @@
+## date (UTC)
+2026-11-29T16:57:13.002734Z
+
+## command
+part2/scripts/run_benchmark.py --mode density --stage-dir /tmp/yzeng2/hw5
+
+## git
+bf679146d1f29432cfcacd2faf2b7468a19298b8  (DIRTY working tree)
+
+## host
+ece000.ece.local.cmu.edu
+
+## uname
+Linux ece000.ece.local.cmu.edu 4.18.0-553.147.1.el8_10.x86_64 #1 SMP Thu Jul 23 06:31:18 EDT 2026 x86_64 x86_64 x86_64 GNU/Linux
+
+## python
+3.11.13 (main, Aug 21 2025, 11:45:17) [GCC 8.5.0 20210514 (Red Hat 8.5.0-28)]
+
+## seed
+971431
+
+## serial cpu
+2
+
+## parallel cpus
+0,2,4,6,8,10
+
+## env
+MKLROOT=/afs/ece.cmu.edu/usr/yzeng2/hw5/hw5-env
+OMP_NUM_THREADS=
+MKL_NUM_THREADS=1
+MKL_DYNAMIC=FALSE
+OMP_PROC_BIND=
+OMP_PLACES=
+LD_LIBRARY_PATH=/afs/ece.cmu.edu/usr/yzeng2/hw5/hw5-env/lib:/afs/ece.cmu.edu/usr/yzeng2/hw5/hw5-env/lib
+
+## variants
+gcc_o1|g++|-O1||1|build/part2/gcc_o1
+gcc_o2_native|g++|-O2 -march=native||1|build/part2/gcc_o2_native
+gcc_o3|g++|-O3||1|build/part2/gcc_o3
+gcc_native|g++|-O3 -march=native||1|build/part2/gcc_native
+gcc_novec|g++|-O3 -march=native -fno-tree-vectorize||1|build/part2/gcc_novec
+gcc_unroll|g++|-O3 -march=native -funroll-loops||1|build/part2/gcc_unroll
+gcc_graphite|g++|-O3 -march=native -floop-nest-optimize||1|build/part2/gcc_graphite
+gcc_auto_parallel|g++|-O3 -march=native -ftree-parallelize-loops=6|-ftree-parallelize-loops=6|6|build/part2/gcc_auto_parallel
+clang_o3|clang++|-O3||1|build/part2/clang_o3
+clang_native|clang++|-O3 -march=native||1|build/part2/clang_native
+clang_unroll|clang++|-O3 -march=native -funroll-loops||1|build/part2/clang_unroll
+mkl|g++|-O2 -I/afs/ece.cmu.edu/usr/yzeng2/hw5/hw5-env/include|-L/afs/ece.cmu.edu/usr/yzeng2/hw5/hw5-env/lib -Wl,-rpath,/afs/ece.cmu.edu/usr/yzeng2/hw5/hw5-env/lib -l:libmkl_rt.so.2 -lpthread -lm -ldl|1|build/part2/mkl
+
+## g++ --version
+g++ (GCC) 8.5.0 20210514 (Red Hat 8.5.0-28)
+
+## clang++ --version
+clang version 20.1.8 ( 20.1.8-2.module+el8.10.0+23372+3f2ea6fa)
+
+## lscpu
+Architecture:        x86_64
+CPU op-mode(s):      32-bit, 64-bit
+Byte Order:          Little Endian
+CPU(s):              24
+On-line CPU(s) list: 0-23
+Thread(s) per core:  2
+Core(s) per socket:  6
+Socket(s):           2
+NUMA node(s):        2
+Vendor ID:           GenuineIntel
+CPU family:          6
+Model:               63
+Model name:          Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
+Stepping:            2
+CPU MHz:             1198.979
+CPU max MHz:         3200.0000
+CPU min MHz:         1200.0000
+BogoMIPS:            4795.01
+Virtualization:      VT-x
+L1d cache:           32K
+L1i cache:           32K
+L2 cache:            256K
+L3 cache:            15360K
+NUMA node0 CPU(s):   0,2,4,6,8,10,12,14,16,18,20,22
+NUMA node1 CPU(s):   1,3,5,7,9,11,13,15,17,19,21,23
+Flags:               fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm cpuid_fault epb invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm xsaveopt cqm_llc cqm_occup_llc dtherm ida arat pln pts md_clear flush_l1d
+
+## lscpu -e
+CPU CORE SOCKET NODE ONLINE
+0   0    0      0    yes
+1   1    1      1    yes
+2   2    0      0    yes
+3   3    1      1    yes
+4   4    0      0    yes
+5   5    1      1    yes
+6   6    0      0    yes
+7   7    1      1    yes
+8   8    0      0    yes
+9   9    1      1    yes
+10  10   0      0    yes
+11  11   1      1    yes
+12  0    0      0    yes
+13  1    1      1    yes
+14  2    0      0    yes
+15  3    1      1    yes
+16  4    0      0    yes
+17  5    1      1    yes
+18  6    0      0    yes
+19  7    1      1    yes
+20  8    0      0    yes
+21  9    1      1    yes
+22  10   0      0    yes
+23  11   1      1    yes
+
+## taskset -pc (driver)
+pid 817652's current affinity list: 0-23
+
+## transparent_hugepage
+[always] madvise never
+
+## cpufreq governor
+performance
+
+## free -h
+total        used        free      shared  buff/cache   available
+Mem:           62Gi        26Gi       6.2Gi       1.8Gi        29Gi        33Gi
+Swap:         8.0Gi       8.0Gi       3.0Mi
+
+## uptime
+11:57:13 up 47 days, 22:22,  9 users,  load average: 2.76, 3.00, 3.28
+
+## vmstat 1 5
+procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
+ 3  0 8385348 6497804 290764 30960400    0    0     2    12    0    0  9  2 88  0  0
+ 5  0 8385348 6457452 290764 30960488    0    0     0     0 9966 14482 10  5 85  0  0
+ 3  0 8385348 6425456 290764 30960532    0    0     0   264 9643 13396 11  5 84  0  0
+ 3  2 8385348 6420160 290764 30960548    0    0     0  1636 8897 13515  9  5 84  2  0
+ 2  0 8385348 6419596 290764 30960552    0    0     0  2092 8281 13325  7  5 85  3  0
+
+## note
+Turbo/frequency scaling cannot be controlled on the shared node; the node is not exclusively reserved.
+
+## selection file
+/afs/ece.cmu.edu/usr/yzeng2/hw5/18647-hw5/part2/results/pilot_20261129_114405/compiler_selection.csv
+
+## best serial variant
+clang_unroll
+
+## matrix seed
+42
+
+## densities
+0.001,0.05
+
+## timing policy
+warmup=2, repeats=5/round, rounds=2, target 20.0 ms per sample; per-call intervals summed; MKL output handle destroyed between calls outside timing
+
+## mkl --info (1 thread)
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64; timed = convert_csr(TRANSPOSE) + export_csr on a fresh input handle
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+

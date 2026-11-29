@@ -1,0 +1,252 @@
+### round=0 clang_unroll n=1024 d=0.05 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o1 n=256 d=0.05 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 32.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 mkl n=512 d=0.05 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64; timed = convert_csr(TRANSPOSE) + export_csr on a fresh input handle
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 33.0 ns
+# validation call diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.033265
+# post-timing diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000005
+
+### round=0 clang_unroll n=512 d=0.05 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 46.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o1 n=256 d=0.001 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 46.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 clang_unroll n=512 d=0.001 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 46.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 mkl n=256 d=0.001 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64; timed = convert_csr(TRANSPOSE) + export_csr on a fresh input handle
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 30.0 ns
+# validation call diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000018
+# post-timing diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000004
+
+### round=0 clang_unroll n=1024 d=0.001 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 30.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o1 n=512 d=0.001 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 33.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o1 n=1024 d=0.05 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 mkl n=256 d=0.05 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64; timed = convert_csr(TRANSPOSE) + export_csr on a fresh input handle
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000021
+# post-timing diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000003
+
+### round=0 mkl n=1024 d=0.05 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64; timed = convert_csr(TRANSPOSE) + export_csr on a fresh input handle
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000071
+# post-timing diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000004
+
+### round=0 gcc_o1 n=1024 d=0.001 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 mkl n=512 d=0.001 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64; timed = convert_csr(TRANSPOSE) + export_csr on a fresh input handle
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000016
+# post-timing diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000002
+
+### round=0 clang_unroll n=256 d=0.05 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 mkl n=1024 d=0.001 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64; timed = convert_csr(TRANSPOSE) + export_csr on a fresh input handle
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000021
+# post-timing diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000003
+
+### round=0 clang_unroll n=256 d=0.001 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o1 n=512 d=0.05 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 mkl n=1024 d=0.001 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64; timed = convert_csr(TRANSPOSE) + export_csr on a fresh input handle
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000016
+# post-timing diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000003
+
+### round=1 gcc_o1 n=256 d=0.05 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 30.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_unroll n=1024 d=0.05 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_unroll n=512 d=0.001 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 mkl n=256 d=0.001 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64; timed = convert_csr(TRANSPOSE) + export_csr on a fresh input handle
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000017
+# post-timing diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000002
+
+### round=1 gcc_o1 n=1024 d=0.05 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_unroll n=512 d=0.05 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_unroll n=256 d=0.001 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 mkl n=256 d=0.05 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64; timed = convert_csr(TRANSPOSE) + export_csr on a fresh input handle
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000018
+# post-timing diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000003
+
+### round=1 clang_unroll n=256 d=0.05 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 mkl n=512 d=0.05 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64; timed = convert_csr(TRANSPOSE) + export_csr on a fresh input handle
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000032
+# post-timing diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000003
+
+### round=1 gcc_o1 n=512 d=0.05 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_o1 n=1024 d=0.001 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 mkl n=1024 d=0.05 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64; timed = convert_csr(TRANSPOSE) + export_csr on a fresh input handle
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000064
+# post-timing diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000004
+
+### round=1 gcc_o1 n=256 d=0.001 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_unroll n=1024 d=0.001 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_o1 n=512 d=0.001 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 mkl n=512 d=0.001 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64; timed = convert_csr(TRANSPOSE) + export_csr on a fresh input handle
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000015
+# post-timing diagnostics: last untimed release (destroy B + destroy/re-create A) seconds=0.000002
+

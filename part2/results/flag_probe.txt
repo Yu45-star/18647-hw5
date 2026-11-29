@@ -1,0 +1,8 @@
+date: 2026-11-29T16:41:26Z
+host: ece000.ece.local.cmu.edu
+gcc: g++ (GCC) 8.5.0 20210514 (Red Hat 8.5.0-28)
+clang: clang version 20.1.8 ( 20.1.8-2.module+el8.10.0+23372+3f2ea6fa)
+graphite (-floop-nest-optimize): available
+polly (-mllvm -polly): NOT available
+icpx: NOT found
+variants:  gcc_o1 gcc_o2_native gcc_o3 gcc_native gcc_novec gcc_unroll gcc_graphite gcc_auto_parallel clang_o3 clang_native clang_unroll

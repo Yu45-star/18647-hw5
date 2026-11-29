@@ -1,0 +1,672 @@
+### round=0 clang_native n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 clang_o3 n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_novec n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o3 n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 clang_native n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 mkl n=128 d=0.01 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last export_csr seconds=0.000020; last destroy seconds=0.000013 (both outside the timed interval)
+# post-timing diagnostics: last export_csr seconds=0.000002; last destroy seconds=0.000000 (both outside the timed interval)
+
+### round=0 gcc_native n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o3 n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 32.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o3 n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 30.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o1 n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 clang_unroll n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 clang_native n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o2_native n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_graphite n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_native n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_unroll n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_novec n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 mkl n=2048 d=0.01 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last export_csr seconds=0.000014; last destroy seconds=0.000027 (both outside the timed interval)
+# post-timing diagnostics: last export_csr seconds=0.000001; last destroy seconds=0.000001 (both outside the timed interval)
+
+### round=0 clang_o3 n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 clang_unroll n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 clang_o3 n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o1 n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_auto_parallel n=512 d=0.01 cpus=0,2,4,6,8,10 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_auto_parallel n=1024 d=0.01 cpus=0,2,4,6,8,10 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 70.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 mkl n=1024 d=0.01 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 34.0 ns
+# validation call diagnostics: last export_csr seconds=0.000015; last destroy seconds=0.000019 (both outside the timed interval)
+# post-timing diagnostics: last export_csr seconds=0.000005; last destroy seconds=0.000001 (both outside the timed interval)
+
+### round=0 gcc_auto_parallel n=128 d=0.01 cpus=0,2,4,6,8,10 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_novec n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 32.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_auto_parallel n=2048 d=0.01 cpus=0,2,4,6,8,10 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_graphite n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_unroll n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_unroll n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 clang_o3 n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o3 n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 clang_unroll n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_graphite n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 32.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o2_native n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 33.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o2_native n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 clang_unroll n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_native n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o1 n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_graphite n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 27.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_unroll n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 mkl n=512 d=0.01 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last export_csr seconds=0.000013; last destroy seconds=0.000013 (both outside the timed interval)
+# post-timing diagnostics: last export_csr seconds=0.000001; last destroy seconds=0.000000 (both outside the timed interval)
+
+### round=0 clang_native n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o1 n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_o2_native n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_native n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=0 gcc_novec n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_o1 n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_novec n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 26.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_auto_parallel n=2048 d=0.01 cpus=0,2,4,6,8,10 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_unroll n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_unroll n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_native n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_unroll n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_native n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_o3 n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_o2_native n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_o1 n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_graphite n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_o3 n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 mkl n=1024 d=0.01 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last export_csr seconds=0.000016; last destroy seconds=0.000015 (both outside the timed interval)
+# post-timing diagnostics: last export_csr seconds=0.000001; last destroy seconds=0.000001 (both outside the timed interval)
+
+### round=1 clang_native n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_unroll n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_auto_parallel n=512 d=0.01 cpus=0,2,4,6,8,10 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_unroll n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 29.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_o3 n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_o2_native n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_native n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_o3 n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_o3 n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 28.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_unroll n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_native n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_o3 n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 30.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 mkl n=512 d=0.01 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last export_csr seconds=0.000018; last destroy seconds=0.000013 (both outside the timed interval)
+# post-timing diagnostics: last export_csr seconds=0.000000; last destroy seconds=0.000000 (both outside the timed interval)
+
+### round=1 gcc_unroll n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_native n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_o3 n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_o2_native n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_auto_parallel n=1024 d=0.01 cpus=0,2,4,6,8,10 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_novec n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_graphite n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 mkl n=128 d=0.01 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last export_csr seconds=0.000012; last destroy seconds=0.000013 (both outside the timed interval)
+# post-timing diagnostics: last export_csr seconds=0.000004; last destroy seconds=0.000000 (both outside the timed interval)
+
+### round=1 gcc_o1 n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_o2_native n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_o3 n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_auto_parallel n=128 d=0.01 cpus=0,2,4,6,8,10 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 50.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_novec n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_o1 n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 mkl n=2048 d=0.01 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; mkl_get_max_threads=1; threads_requested=1; LP64
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: last export_csr seconds=0.000012; last destroy seconds=0.000025 (both outside the timed interval)
+# post-timing diagnostics: last export_csr seconds=0.000000; last destroy seconds=0.000001 (both outside the timed interval)
+
+### round=1 gcc_native n=128 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_unroll n=1024 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_graphite n=2048 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_graphite n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 gcc_novec n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+
+### round=1 clang_native n=512 d=0.01 cpus=2 exit=0
+# backend: native naive scan kernel (transpose.cpp), preallocated output
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s; timer overhead (median empty interval): 25.0 ns
+# validation call diagnostics: 
+# post-timing diagnostics: 
+

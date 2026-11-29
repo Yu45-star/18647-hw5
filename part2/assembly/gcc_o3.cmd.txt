@@ -1,0 +1,1 @@
+g++ -std=c++17 -Wall -Wextra -fno-lto -O3 -S part2/src/transpose.cpp

@@ -1,0 +1,21 @@
+part2/src/transpose.cpp:11:6: note: not vectorized: multiple nested loops.
+part2/src/transpose.cpp:11:6: note: not vectorized: control flow in loop.
+part2/src/transpose.cpp:11:6: note: not vectorized: control flow in loop.
+part2/src/transpose.cpp:17:23: note: not vectorized: multiple nested loops.
+part2/src/transpose.cpp:17:23: note: bad loop form.
+part2/src/transpose.cpp:19:27: note: not vectorized: multiple nested loops.
+part2/src/transpose.cpp:19:27: note: bad loop form.
+part2/src/transpose.cpp:20:35: note: not vectorized: not suitable for scatter store MASK_STORE (_18, 32B, _82, r_74);
+part2/src/transpose.cpp:20:35: note: bad data references.
+part2/src/transpose.cpp:17:23: note: not vectorized: not enough data-refs in basic block.
+part2/src/transpose.cpp:18:16: note: not vectorized: not enough data-refs in basic block.
+part2/src/transpose.cpp:20:35: note: not vectorized: no grouped stores in basic block.
+part2/src/transpose.cpp:21:17: note: not vectorized: not enough data-refs in basic block.
+part2/src/transpose.cpp:24:21: note: not consecutive access *_36 = r_74;
+part2/src/transpose.cpp:24:21: note: not consecutive access _29 = *_33;
+part2/src/transpose.cpp:24:21: note: not consecutive access *_30 = _29;
+part2/src/transpose.cpp:24:21: note: not vectorized: no grouped stores in basic block.
+part2/src/transpose.cpp:20:35: note: not vectorized: not enough data-refs in basic block.
+part2/src/transpose.cpp:19:27: note: not vectorized: not enough data-refs in basic block.
+part2/src/transpose.cpp:17:23: note: not vectorized: not enough data-refs in basic block.
+part2/src/transpose.cpp:30:1: note: not vectorized: not enough data-refs in basic block.

@@ -1,0 +1,5 @@
+part2/src/transpose.cpp:20:13: remark: loop not vectorized: value that could not be identified as reduction is used outside the loop [-Rpass-analysis=loop-vectorize]
+   20 |             for (int k = rp[r]; k < rp[r + 1]; ++k) {
+      |             ^
+part2/src/transpose.cpp:20:13: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+part2/src/transpose.cpp:20:13: remark: unrolled loop by a factor of 4 with run-time trip count [-Rpass=loop-unroll]
