@@ -90,12 +90,13 @@ def cmd_select(run_dir: Path) -> None:
     res = pd.DataFrame(rows)
     key = "geomean_speedup_vs_" + base
 
-    serial = res[res["kind"] == "serial"].sort_values(key, ascending=False)
+    # The baseline is the reference, not a candidate for "best compiler".
+    serial = res[(res["kind"] == "serial") & (res["variant"] != base)].sort_values(key, ascending=False)
     best_score = serial[key].max()
     near = serial[serial[key] >= best_score * (1 - TIE_TOLERANCE)]
     chosen = near.sort_values(["n_flags", key], ascending=[True, False]).iloc[0]["variant"]
     res["selected"] = (res["variant"] == chosen).astype(int)
-    res["rank_serial"] = res[key].where(res["kind"] == "serial").rank(ascending=False)
+    res["rank_serial"] = res[key].where(res["variant"].isin(serial["variant"])).rank(ascending=False)
     res = res.sort_values(["kind", key], ascending=[False, False])
     res.to_csv(run_dir / "compiler_selection.csv", index=False)
 
