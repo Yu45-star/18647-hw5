@@ -56,7 +56,7 @@ Single run: `./build/part2/gcc_o1 --size 1024 --density 0.01 --seed 42 --header`
 - **Input.** The input matrix is generated deterministically by a portable SplitMix64-based generator: every row gets ⌊K/n⌋ or ⌊K/n⌋+1 nonzeros, where K = round(density·n²). Every method receives the same input, which is checked through `input_hash`.
 - **Correctness.** The scripts require every method to produce an identical canonical output (`output_hash`).
 - **Metric.** Effective bandwidth counts one CSR read plus one CSR written: 2·(12·nnz + 4·(n+1)) bytes per transpose.
-- **Timing.** Every method uses the same per-call timing. MKL's output-handle destruction happens outside the timed interval; its internal output allocation happens inside it.
+- **Timing.** Every method uses the same per-call timing. For MKL, each timed call is `mkl_sparse_convert_csr` plus `export_csr` on a freshly created input handle. Destroying and re-creating the handles happens between calls, outside timing. MKL's internal output allocation happens inside the timed call.
 
 ## Layout
 
