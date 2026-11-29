@@ -26,9 +26,32 @@ void transpose_backend_init(int threads) {
     }
 }
 
+// Instruction-set code path MKL dispatches to on this CPU (the version string
+// does not include it). Macros are checked individually because the set of
+// MKL_CBWR_* constants differs between MKL releases.
+static std::string mkl_code_path() {
+    const int branch = mkl_cbwr_get_auto_branch();
+#ifdef MKL_CBWR_AVX512_E1
+    if (branch == MKL_CBWR_AVX512_E1) return "AVX512_E1";
+#endif
+#ifdef MKL_CBWR_AVX512
+    if (branch == MKL_CBWR_AVX512) return "AVX512";
+#endif
+#ifdef MKL_CBWR_AVX2
+    if (branch == MKL_CBWR_AVX2) return "AVX2";
+#endif
+#ifdef MKL_CBWR_AVX
+    if (branch == MKL_CBWR_AVX) return "AVX";
+#endif
+#ifdef MKL_CBWR_SSE4_2
+    if (branch == MKL_CBWR_SSE4_2) return "SSE4_2";
+#endif
+    return "branch#" + std::to_string(branch);
+}
+
 std::string transpose_backend_info() {
     char version[512] = {0};
     mkl_get_version_string(version, static_cast<int>(sizeof(version)));
-    return std::string(version) + "; mkl_get_max_threads=" +
-           std::to_string(mkl_get_max_threads());
+    return std::string(version) + "; code_path=" + mkl_code_path() +
+           "; mkl_get_max_threads=" + std::to_string(mkl_get_max_threads());
 }

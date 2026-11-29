@@ -21,6 +21,19 @@ taskset -c 2 ./build/part1/gcc_o1 --size 1024 --warmup 3 --repeats 10 --method g
 taskset -c 2 ./build/part1/mkl    --size 1024 --warmup 3 --repeats 10 --method mkl --threads 1 --header
 ```
 
+### Part 1 experiment pipeline (ece000)
+
+```bash
+python part1/scripts/run_benchmark.py --mode smoke                    # quick end-to-end check
+python part1/scripts/run_benchmark.py --mode tune                     # compiler pilot, all variants
+python part1/scripts/analyze.py select part1/results/tune_<stamp>     # -> compiler_selection.csv
+python part1/scripts/run_benchmark.py --mode final --parallel --supplementary \
+       --stage-dir /tmp/$USER/hw5                                     # final sweep (staged off AFS)
+python part1/scripts/analyze.py final part1/results/final_<stamp>     # -> plots/plot-part1.pdf
+```
+
+`run_benchmark.py` pins each process with `taskset`. It picks the CPUs automatically from `lscpu` and the allowed affinity mask; use `--cpu` / `--par-cpus` to override. It runs the jobs in a seeded random order and writes `raw.csv`, `failures.csv`, `run_metadata.txt`, `load_log.txt` and `stderr.log` to a new timestamped directory. It never overwrites an existing results directory. `--dry-run` prints the job list.
+
 On macOS, `make part1-compiler part1-test part1-asan` builds and checks the portable `local_*` variants. It does not build MKL or OpenMP.
 
 ## Layout
