@@ -143,6 +143,7 @@ help:
 	@echo "         part1-asan part1-assembly part1-variants part1-probe clean"
 	@echo "         part2-baseline part2-compiler part2-mkl part2-all part2-test"
 	@echo "         part2-asan part2-assembly part2-variants part2-probe"
+	@echo "         part3-test part3-variants   (tuning: python part3/scripts/autotune.py tune|final)"
 	@echo "Platform: $(UNAME_S); variants: $(VARIANTS)"
 
 part1-baseline: $(B1)/$(BASELINE)
@@ -262,3 +263,18 @@ part2-probe:
 
 clean:
 	rm -rf $(BUILD)
+
+# ===========================================================================
+# Part 3: autotuned dense transpose. Kernels are generated and compiled by
+# part3/scripts/autotune.py (GCC -O3 -march=native, -fopenmp for OpenMP
+# kernels) and linked with the unchanged Part 1 harness.
+# ===========================================================================
+PYTHON ?= python3
+
+.PHONY: part3-test part3-variants
+part3-test:
+	$(PYTHON) part3/scripts/autotune.py selftest
+
+part3-variants:
+	@echo "baseline_naive|$(CXX_GCC)|-O3 -march=native (part1/src/transpose.cpp)||1|build/part3/bin/baseline_naive"
+	@echo "generated|$(CXX_GCC)|-O3 -march=native [-fopenmp] (part3/scripts/gen_kernel.py)||1-6|build/part3/bin/<kernel_id>"

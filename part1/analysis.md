@@ -85,6 +85,19 @@ At N = 3000 and 6000 the naive kernel is about 3× faster than at 2048–8192. H
 
 ## Limitations
 
+- **Process-to-process variation.**
+  - **What was seen.** Part 2 later found that on ece000 the same configuration can run up to about 2–2.5× slower in one process than in another, while samples within one process agree closely. The cause is unexplained; it is not time slicing on the pinned CPU and not load on the SMT sibling (see `part2/analysis.md`).
+  - **Effect on these Part 1 numbers.** Each Part 1 configuration was measured in only 2 processes (rounds) of 5 samples. Samples within a process agreed to within 1.2×. Between the two processes, most configurations agreed to within 1.1×, but a few differed by 1.5–2×:
+    - GCC `-O2 -march=native` at N=32 (1.5×) and N=128 (1.75×)
+    - auto-parallel at N=512 (2.0×)
+    - single-thread MKL at N=4096 (1.6×)
+    - 6-thread MKL at N=32, 64 and 128 (1.45–1.85×)
+  - **What still holds.** The individual medians at those points are uncertain by up to that factor. The conclusions above hold in each process separately:
+    - MKL beat the baseline in both rounds at every N, by 2.5–15×.
+    - The best compiler's speedup over `-O1` was within about 0.6–1.1× in both rounds, with no consistent gain.
+    - The large-N results (N ≥ 2048) varied by ≤ 1.1× for the compiled kernels.
+
+  Part 1 was not re-run with the 8-process protocol used in Part 2.
 - **Shared node.** ece000 was not reserved. During the final run the load average rose from 3.3 to 6.0 on 24 logical CPUs, and swap was fully used by other processes; 33 GiB of memory remained available. Parallel runs at small N show wide min–max ranges (for example, 6-thread MKL at N = 32: 16.6–46.1 GB/s).
 - **Uncontrolled hardware settings.** CPU frequency and turbo could not be controlled; the governor was `performance`. Transparent huge pages were set to `always`, which may reduce TLB pressure compared with 4 KiB pages.
 - **What is measured.** These are warm-cache, repeated-call numbers. They are not cold-cache or STREAM-style DRAM bandwidth. The cache, TLB and conflict-miss explanations above are hypotheses consistent with the data; no performance counters were collected.

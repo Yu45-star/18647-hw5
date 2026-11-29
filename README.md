@@ -3,7 +3,7 @@
 Status:
 - Part 1 (dense transpose) is complete; see `part1/analysis.md` and `plots/plot-part1.pdf`.
 - Part 2 (sparse CSR transpose) is complete; see `part2/analysis.md` and `plots/plot-part2.pdf`.
-- Part 3 is not started yet.
+- Part 3 (autotuning) is implemented and tested locally; ece000 tuning and measurements are pending.
 
 ## Part 1 — build and test
 
@@ -58,9 +58,31 @@ Single run: `./build/part2/gcc_o1 --size 1024 --density 0.01 --seed 42 --header`
 - **Metric.** Effective bandwidth counts one CSR read plus one CSR written: 2·(12·nnz + 4·(n+1)) bytes per transpose.
 - **Timing.** Every method uses the same per-call timing. For MKL, each timed call is `mkl_sparse_convert_csr` plus `export_csr` on a freshly created input handle. Destroying and re-creating the handles happens between calls, outside timing. MKL's internal output allocation happens inside the timed call.
 
+## Part 3 — automatic performance tuning (ece000)
+
+```bash
+source setup_env.sh
+make part1-mkl part3-test                                   # MKL reference binary + correctness of generated kernels
+python part3/scripts/autotune.py tune  --stage-dir /tmp/$USER/hw5
+python part3/scripts/analyze.py tune  $(ls -d part3/results/tune_*  | tail -1)
+python part3/scripts/autotune.py final --stage-dir /tmp/$USER/hw5
+python part3/scripts/analyze.py final $(ls -d part3/results/final_* | tail -1)   # -> plots/plot-part3.pdf
+```
+
+- **Kernel generator.** `part3/scripts/gen_kernel.py` prints the C++ kernel for a given set of parameters: 1-level (4 loops) or 2-level (6 loops) tiling with compile-time block sizes, the innermost loop unrolled either explicitly or with `#pragma GCC unroll`, and an optional OpenMP schedule on the outermost tile loop. Example: `python3 part3/scripts/gen_kernel.py --levels 2 --b1 256 --b2 16 --unroll 4`.
+- **Autotuner.** `autotune.py tune` searches in stages:
+  - A: 1-level block sizes
+  - B: the 2-level B1 × B2 grid
+  - C: unroll factor and unroll mode
+  - D: OpenMP schedule × 1/2/4/6 threads
+
+  Block sizes are square powers of two that evenly divide the tuning sizes. The selected kernels are exported to `part3/src/generated/` and their assembly to `part3/assembly/`.
+- **Build and timing.** Every Part 3 kernel is compiled with GCC `-O3 -march=native` and timed with the unchanged Part 1 harness. The baseline is the Part 1 naive kernel built with the same flags.
+
 ## Layout
 
 - `part1/src/` — kernel (`transpose.cpp`), MKL wrapper (`transpose_mkl.cpp`), harness (`benchmark.cpp`) and helpers
+- `part3/scripts/` — kernel generator, autotuner, analysis; `part3/src/` — backend + exported generated kernels
 - `part2/src/` — CSR scan kernel (`transpose.cpp`), MKL Inspector-Executor wrapper (`transpose_mkl.cpp`), CSR generator/reference/validation (`csr.hpp`) and harness
 - `part1/assembly/` — generated assembly and compiler remarks
 - `part1/results/` — raw measurements and metadata
