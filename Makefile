@@ -57,6 +57,7 @@ ifeq ($(UNAME_S),Linux)
   POLLY_OK    := $(shell echo 'void f(){}' | \
                    $(CXX_CLANG) -x c++ -O3 -mllvm -polly -c -o /dev/null - >/dev/null 2>&1 && echo yes)
   ICPX_OK     := $(shell command -v $(CXX_ICPX) >/dev/null 2>&1 && echo yes)
+  CLANG_OK    := $(shell command -v $(CXX_CLANG) >/dev/null 2>&1 && echo yes)
 
   BASELINE := gcc_o1
   $(eval $(call add_variant,gcc_o1,$(CXX_GCC),-O1,,1,gcc))
@@ -69,9 +70,13 @@ ifeq ($(UNAME_S),Linux)
     $(eval $(call add_variant,gcc_graphite,$(CXX_GCC),-O3 -march=native -floop-nest-optimize,,1,gcc))
   endif
   $(eval $(call add_variant,gcc_auto_parallel,$(CXX_GCC),-O3 -march=native -ftree-parallelize-loops=$(AUTOPAR_THREADS),-ftree-parallelize-loops=$(AUTOPAR_THREADS),$(AUTOPAR_THREADS),gcc))
-  $(eval $(call add_variant,clang_o3,$(CXX_CLANG),-O3,,1,clang))
-  $(eval $(call add_variant,clang_native,$(CXX_CLANG),-O3 -march=native,,1,clang))
-  $(eval $(call add_variant,clang_unroll,$(CXX_CLANG),-O3 -march=native -funroll-loops,,1,clang))
+  # Clang variants only if clang++ exists (ece000: Clang 20.1.8), so a GCC-only
+  # machine can still build and test everything else.
+  ifeq ($(CLANG_OK),yes)
+    $(eval $(call add_variant,clang_o3,$(CXX_CLANG),-O3,,1,clang))
+    $(eval $(call add_variant,clang_native,$(CXX_CLANG),-O3 -march=native,,1,clang))
+    $(eval $(call add_variant,clang_unroll,$(CXX_CLANG),-O3 -march=native -funroll-loops,,1,clang))
+  endif
   ifeq ($(POLLY_OK),yes)
     $(eval $(call add_variant,clang_polly,$(CXX_CLANG),-O3 -march=native -mllvm -polly,,1,clang))
   endif
