@@ -1,0 +1,2520 @@
+### F r0 baseline_naive n=512 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl n=256 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_serial n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 baseline_naive n=1024 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl n=1024 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl_par n=2048 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_2level n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 baseline_naive n=8192 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_2level n=32 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl n=2048 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_serial n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl_par n=1024 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_2level n=2048 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_2level n=512 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_omp_t6 n=64 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_1level n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_serial n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_2level n=64 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl n=32 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl n=128 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_1level n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_serial n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_omp_t6 n=256 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_serial n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 baseline_naive n=2048 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_omp_t6 n=8192 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl_par n=128 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_1level n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_1level n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl_par n=32 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 baseline_naive n=256 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_omp_t6 n=32 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_omp_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_omp_t6 n=2048 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl_par n=4096 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 baseline_naive n=128 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl_par n=256 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_2level n=8192 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_serial n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl_par n=64 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_2level n=128 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 baseline_naive n=32 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl_par n=512 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_1level n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_1level n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_1level n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl n=512 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_2level n=256 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_omp_t6 n=512 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_2level n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_omp_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_omp_t6 n=128 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl n=8192 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 baseline_naive n=64 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_serial n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl n=4096 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_1level n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_serial n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl n=64 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_serial n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 baseline_naive n=4096 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 mkl_par n=8192 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r0 best_1level n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl_par n=32 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_omp_t6 n=32 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl n=256 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl n=2048 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_serial n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl n=8192 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_omp_t6 n=256 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_2level n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl_par n=2048 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_1level n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_serial n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_omp_t6 n=64 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl n=512 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_omp_t6 n=2048 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 baseline_naive n=8192 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_2level n=8192 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_1level n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_1level n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_2level n=512 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_1level n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl n=64 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_omp_t6 n=512 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_omp_t6 n=8192 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl_par n=1024 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 baseline_naive n=32 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_1level n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 baseline_naive n=1024 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl_par n=128 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl n=128 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_1level n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_serial n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 baseline_naive n=128 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_2level n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl_par n=256 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 baseline_naive n=2048 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_2level n=128 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_serial n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl n=1024 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_serial n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 baseline_naive n=256 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl_par n=512 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 baseline_naive n=64 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_serial n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_omp_t6 n=128 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl_par n=8192 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_omp_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl n=32 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl_par n=64 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl_par n=4096 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 mkl n=4096 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 baseline_naive n=4096 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_serial n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_2level n=2048 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_2level n=256 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_omp_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_2level n=32 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_serial n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_serial n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_1level n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_2level n=64 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 baseline_naive n=512 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_1level n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r1 best_1level n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl n=8192 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_1level n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_2level n=32 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_1level n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_omp_t6 n=256 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_1level n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 baseline_naive n=64 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_2level n=8192 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 baseline_naive n=256 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 baseline_naive n=1024 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl_par n=32 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl_par n=1024 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_1level n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl_par n=256 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_serial n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 baseline_naive n=128 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_2level n=2048 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl_par n=2048 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_serial n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_omp_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_omp_t6 n=2048 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 baseline_naive n=4096 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_serial n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl_par n=64 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_2level n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_2level n=256 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_1level n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_1level n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl n=128 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 baseline_naive n=2048 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_2level n=64 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_omp_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_omp_t6 n=128 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 baseline_naive n=8192 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_2level n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_1level n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 baseline_naive n=32 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_serial n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_omp_t6 n=32 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_1level n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_serial n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl n=64 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_2level n=128 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl_par n=128 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_serial n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_omp_t6 n=8192 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_serial n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl_par n=8192 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl n=32 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl n=1024 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_2level n=512 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl_par n=4096 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 baseline_naive n=512 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_omp_t6 n=512 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl n=2048 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_omp_t6 n=64 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_1level n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl n=512 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl n=4096 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl n=256 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_serial n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 mkl_par n=512 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r2 best_serial n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 baseline_naive n=512 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_2level n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_2level n=64 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 baseline_naive n=32 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl_par n=2048 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_serial n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_1level n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl n=32 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl_par n=512 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 baseline_naive n=4096 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_omp_t6 n=128 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl n=8192 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_omp_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_serial n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_2level n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_serial n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl n=256 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl_par n=128 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_serial n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_1level n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 baseline_naive n=256 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_1level n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl n=64 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_2level n=2048 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 baseline_naive n=64 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_1level n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 baseline_naive n=128 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl_par n=1024 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl n=128 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_omp_t6 n=8192 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_omp_t6 n=512 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_omp_t6 n=32 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_omp_t6 n=64 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl n=512 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl n=4096 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl_par n=32 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl n=1024 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_2level n=32 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_1level n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_2level n=256 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_omp_t6 n=256 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl_par n=8192 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl_par n=4096 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_serial n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_omp_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 baseline_naive n=8192 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_2level n=8192 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_2level n=128 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_serial n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_serial n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_1level n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_omp_t6 n=2048 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl n=2048 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_1level n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_serial n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_2level n=512 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_1level n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_1level n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 best_serial n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl_par n=64 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 baseline_naive n=1024 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 baseline_naive n=2048 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r3 mkl_par n=256 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl_par n=64 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_omp_t6 n=32 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_1level n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_2level n=256 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_2level n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 baseline_naive n=2048 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl n=512 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_serial n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_1level n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_2level n=64 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_serial n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_serial n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_2level n=512 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_1level n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_serial n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 baseline_naive n=64 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_1level n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_2level n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_1level n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_serial n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_1level n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_omp_t6 n=128 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 baseline_naive n=32 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 baseline_naive n=256 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_omp_t6 n=64 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl_par n=2048 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_omp_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_1level n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl_par n=512 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl_par n=4096 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 baseline_naive n=128 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl n=32 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_1level n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 baseline_naive n=4096 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_serial n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 baseline_naive n=8192 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl n=8192 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl_par n=256 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl n=256 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl n=64 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl n=2048 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_omp_t6 n=2048 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_2level n=32 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl n=1024 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_2level n=2048 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_serial n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_1level n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_omp_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_2level n=128 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 baseline_naive n=1024 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl_par n=8192 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl_par n=128 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_omp_t6 n=256 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 baseline_naive n=512 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_2level n=8192 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_omp_t6 n=8192 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_serial n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_omp_t6 n=512 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl_par n=32 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl n=4096 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl_par n=1024 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 mkl n=128 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r4 best_serial n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl_par n=1024 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 baseline_naive n=2048 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl_par n=64 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl_par n=2048 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_serial n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_2level n=128 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_omp_t6 n=32 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_1level n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl_par n=512 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl_par n=4096 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_serial n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl n=1024 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_serial n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_serial n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_2level n=512 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 baseline_naive n=1024 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 baseline_naive n=8192 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_serial n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_2level n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 baseline_naive n=128 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_serial n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_2level n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_1level n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_2level n=2048 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 baseline_naive n=256 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_2level n=256 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 baseline_naive n=64 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_omp_t6 n=256 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_2level n=64 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl n=256 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 baseline_naive n=32 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_omp_t6 n=64 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_1level n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_serial n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_omp_t6 n=128 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_1level n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_2level n=32 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_omp_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl_par n=128 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_2level n=8192 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl n=128 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl_par n=256 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl n=4096 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_1level n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl n=32 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl_par n=8192 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 baseline_naive n=4096 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_serial n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl n=512 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl n=2048 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl n=64 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl n=8192 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_1level n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_omp_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 mkl_par n=32 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_omp_t6 n=2048 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_1level n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_serial n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_1level n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_omp_t6 n=8192 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 baseline_naive n=512 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_omp_t6 n=512 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r5 best_1level n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl n=2048 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_2level n=128 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_serial n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_omp_t6 n=8192 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_1level n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_omp_t6 n=64 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_1level n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl n=512 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl n=32 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_serial n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_omp_t6 n=256 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_serial n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_2level n=8192 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_2level n=64 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl_par n=512 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl_par n=32 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl_par n=64 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_omp_t6 n=2048 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_1level n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_omp_t6 n=32 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl n=64 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_1level n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 baseline_naive n=8192 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_serial n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_omp_t6 n=128 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 baseline_naive n=4096 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl n=8192 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_1level n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_1level n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_serial n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_omp_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_2level n=2048 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl_par n=1024 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_1level n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 baseline_naive n=256 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 baseline_naive n=512 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 baseline_naive n=2048 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 baseline_naive n=1024 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 baseline_naive n=128 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl_par n=4096 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl_par n=2048 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_2level n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl n=128 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_omp_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl n=4096 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_2level n=512 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_1level n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl n=1024 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_serial n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_serial n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 baseline_naive n=64 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl_par n=128 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_omp_t6 n=512 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl_par n=256 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_2level n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_2level n=32 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_serial n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl n=256 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 baseline_naive n=32 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_2level n=256 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 mkl_par n=8192 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_1level n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r6 best_serial n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_omp_t6 n=8192 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_omp_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_omp_t6 n=64 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_1level n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl_par n=128 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_2level n=512 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_serial n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_2level n=32 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_2level n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl n=8192 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_omp_t6 n=256 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 baseline_naive n=256 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 baseline_naive n=64 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_1level n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl_par n=4096 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 baseline_naive n=8192 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_serial n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_1level n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_2level n=256 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_omp_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl n=1024 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl n=32 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl n=4096 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_serial n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl n=64 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl_par n=256 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_2level n=64 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_2level n=8192 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 baseline_naive n=1024 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_serial n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_omp_t6 n=2048 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_omp_t6 n=128 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl_par n=1024 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 baseline_naive n=2048 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_1level n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl_par n=2048 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_1level n=256 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_serial n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_1level n=512 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl n=128 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 baseline_naive n=128 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_2level n=128 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 baseline_naive n=32 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_omp_t6 n=32 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl_par n=512 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_serial n=8192 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_1level n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_1level n=32 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl n=2048 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl_par n=64 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_serial n=128 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 baseline_naive n=512 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl n=512 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 baseline_naive n=4096 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl_par n=32 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_1level n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl_par n=8192 t=6 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_serial n=64 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_2level n=2048 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 mkl n=256 t=1 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_serial n=2048 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_2level n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### F r7 best_omp_t6 n=512 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+

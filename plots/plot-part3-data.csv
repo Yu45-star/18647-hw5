@@ -1,0 +1,12 @@
+HW5 Part 3: autotuned dense transpose, median effective bandwidth (GB/s = 1e9 B/s)
+
+N,"Baseline: naive double loop, GCC -O3 -march=native (1 thread)","Best 1-level tiling B=8 (1 thread)","Best 2-level tiling 256/8 (1 thread)","Best serial: 1-level tiling B=8, unroll 2 (1 thread)","OpenMP collapse: 1-level tiling B=8, unroll 2 (6 threads)","Intel MKL mkl_domatcopy (1 thread)","Intel MKL mkl_domatcopy (6 threads)"
+32,41.0554,26.9762,25.1370,15.0832,4.3699,44.4557,22.8480
+64,10.5822,19.8794,23.0580,14.3579,11.7359,42.7338,17.4828
+128,3.8259,17.3403,17.3296,16.1963,21.6968,27.3175,52.9454
+256,3.1527,12.1772,11.1349,11.4371,26.4062,19.8593,43.2289
+512,2.3445,7.6899,7.2765,7.0704,19.5260,19.3958,43.0266
+1024,2.5471,4.2839,4.4441,4.9638,16.5181,9.1026,35.3877
+2048,1.0925,2.6925,3.0897,3.3636,13.3171,16.2996,30.0149
+4096,1.1042,3.1023,3.0625,3.0006,10.7706,14.2643,22.8895
+8192,1.1602,3.1118,3.1119,3.0525,9.3081,12.9459,23.3365

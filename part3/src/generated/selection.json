@@ -1,0 +1,48 @@
+{
+  "tuning_sizes": [
+    1024,
+    4096
+  ],
+  "score": "geometric mean over sizes of median GB/s",
+  "best_1level": {
+    "kernel_id": "t1_b8_u1",
+    "levels": 1,
+    "b1": 8,
+    "b2": 0,
+    "unroll": 1,
+    "unroll_mode": "explicit",
+    "omp": "none",
+    "kind": "generated"
+  },
+  "best_2level": {
+    "kernel_id": "t2_b256x8_u1",
+    "levels": 2,
+    "b1": 256,
+    "b2": 8,
+    "unroll": 1,
+    "unroll_mode": "explicit",
+    "omp": "none",
+    "kind": "generated"
+  },
+  "best_serial": {
+    "kernel_id": "t1_b8_u2",
+    "levels": 1,
+    "b1": 8,
+    "b2": 0,
+    "unroll": 2,
+    "unroll_mode": "explicit",
+    "omp": "none",
+    "kind": "generated"
+  },
+  "best_omp": {
+    "kernel_id": "t1_b8_u2_ompcollapse",
+    "levels": 1,
+    "b1": 8,
+    "b2": 0,
+    "unroll": 2,
+    "unroll_mode": "explicit",
+    "omp": "collapse",
+    "kind": "generated"
+  },
+  "baseline_score": 1.66673168188149
+}

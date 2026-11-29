@@ -1,0 +1,1740 @@
+### A r0 t1_b64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b64_u1: levels=1 B1=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 t1_b512_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b512_u1: levels=1 B1=512 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 t1_b8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 t1_b256_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b256_u1: levels=1 B1=256 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 t1_b32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b32_u1: levels=1 B1=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 t1_b16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b16_u1: levels=1 B1=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 baseline_naive n=1024 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 t1_b64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b64_u1: levels=1 B1=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 baseline_naive n=4096 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 t1_b32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b32_u1: levels=1 B1=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 t1_b128_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b128_u1: levels=1 B1=128 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 t1_b256_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b256_u1: levels=1 B1=256 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 t1_b512_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b512_u1: levels=1 B1=512 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 t1_b8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 t1_b16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b16_u1: levels=1 B1=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r0 t1_b128_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b128_u1: levels=1 B1=128 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b256_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b256_u1: levels=1 B1=256 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 baseline_naive n=1024 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b16_u1: levels=1 B1=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b64_u1: levels=1 B1=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b64_u1: levels=1 B1=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b256_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b256_u1: levels=1 B1=256 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b32_u1: levels=1 B1=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b512_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b512_u1: levels=1 B1=512 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b128_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b128_u1: levels=1 B1=128 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b128_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b128_u1: levels=1 B1=128 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b16_u1: levels=1 B1=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b512_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b512_u1: levels=1 B1=512 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 baseline_naive n=4096 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r1 t1_b32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b32_u1: levels=1 B1=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b128_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b128_u1: levels=1 B1=128 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 baseline_naive n=1024 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b256_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b256_u1: levels=1 B1=256 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 baseline_naive n=4096 t=1 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b64_u1: levels=1 B1=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b256_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b256_u1: levels=1 B1=256 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b128_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b128_u1: levels=1 B1=128 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b16_u1: levels=1 B1=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b16_u1: levels=1 B1=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b32_u1: levels=1 B1=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b32_u1: levels=1 B1=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b512_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b512_u1: levels=1 B1=512 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b512_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b512_u1: levels=1 B1=512 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### A r2 t1_b64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b64_u1: levels=1 B1=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b64x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b64x32_u1: levels=2 B1=64 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b512x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x16_u1: levels=2 B1=512 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b1024x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x16_u1: levels=2 B1=1024 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b256x64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x64_u1: levels=2 B1=256 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b1024x64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x64_u1: levels=2 B1=1024 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b512x64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x64_u1: levels=2 B1=512 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b256x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b64x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b64x4_u1: levels=2 B1=64 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b64x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b64x8_u1: levels=2 B1=64 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b256x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x16_u1: levels=2 B1=256 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b512x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x8_u1: levels=2 B1=512 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b128x64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x64_u1: levels=2 B1=128 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b128x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x8_u1: levels=2 B1=128 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b1024x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x4_u1: levels=2 B1=1024 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b64x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b64x16_u1: levels=2 B1=64 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b256x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x4_u1: levels=2 B1=256 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b1024x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x4_u1: levels=2 B1=1024 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b1024x64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x64_u1: levels=2 B1=1024 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b64x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b64x8_u1: levels=2 B1=64 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b512x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x4_u1: levels=2 B1=512 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b64x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b64x4_u1: levels=2 B1=64 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b1024x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x32_u1: levels=2 B1=1024 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b256x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x32_u1: levels=2 B1=256 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b64x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b64x16_u1: levels=2 B1=64 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b128x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x4_u1: levels=2 B1=128 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b512x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x4_u1: levels=2 B1=512 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b1024x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x8_u1: levels=2 B1=1024 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b512x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x32_u1: levels=2 B1=512 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b256x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b256x64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x64_u1: levels=2 B1=256 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b128x64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x64_u1: levels=2 B1=128 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b512x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x8_u1: levels=2 B1=512 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b128x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x32_u1: levels=2 B1=128 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b1024x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x32_u1: levels=2 B1=1024 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b1024x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x8_u1: levels=2 B1=1024 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b128x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x4_u1: levels=2 B1=128 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b256x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x32_u1: levels=2 B1=256 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b128x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x32_u1: levels=2 B1=128 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b256x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x16_u1: levels=2 B1=256 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b128x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x8_u1: levels=2 B1=128 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b512x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x16_u1: levels=2 B1=512 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b1024x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x16_u1: levels=2 B1=1024 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b128x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x16_u1: levels=2 B1=128 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b512x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x32_u1: levels=2 B1=512 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b512x64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x64_u1: levels=2 B1=512 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b256x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x4_u1: levels=2 B1=256 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b64x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b64x32_u1: levels=2 B1=64 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r0 t2_b128x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x16_u1: levels=2 B1=128 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b64x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b64x16_u1: levels=2 B1=64 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b256x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x32_u1: levels=2 B1=256 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b64x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b64x32_u1: levels=2 B1=64 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b128x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x4_u1: levels=2 B1=128 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b256x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x32_u1: levels=2 B1=256 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b1024x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x32_u1: levels=2 B1=1024 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b1024x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x8_u1: levels=2 B1=1024 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b64x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b64x4_u1: levels=2 B1=64 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b1024x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x16_u1: levels=2 B1=1024 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b512x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x8_u1: levels=2 B1=512 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b128x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x32_u1: levels=2 B1=128 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b1024x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x4_u1: levels=2 B1=1024 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b64x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b64x4_u1: levels=2 B1=64 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b256x64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x64_u1: levels=2 B1=256 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b1024x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x4_u1: levels=2 B1=1024 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b256x64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x64_u1: levels=2 B1=256 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b64x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b64x32_u1: levels=2 B1=64 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b512x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x16_u1: levels=2 B1=512 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b512x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x32_u1: levels=2 B1=512 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b1024x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x32_u1: levels=2 B1=1024 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b128x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x16_u1: levels=2 B1=128 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b64x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b64x8_u1: levels=2 B1=64 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b128x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x4_u1: levels=2 B1=128 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b1024x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x8_u1: levels=2 B1=1024 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b256x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x16_u1: levels=2 B1=256 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b64x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b64x8_u1: levels=2 B1=64 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b512x64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x64_u1: levels=2 B1=512 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b1024x64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x64_u1: levels=2 B1=1024 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b128x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x32_u1: levels=2 B1=128 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b1024x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x16_u1: levels=2 B1=1024 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b256x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b256x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x4_u1: levels=2 B1=256 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b1024x64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x64_u1: levels=2 B1=1024 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b256x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b128x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x8_u1: levels=2 B1=128 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b256x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x4_u1: levels=2 B1=256 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b128x64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x64_u1: levels=2 B1=128 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b128x64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x64_u1: levels=2 B1=128 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b512x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x4_u1: levels=2 B1=512 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b256x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x16_u1: levels=2 B1=256 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b512x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x16_u1: levels=2 B1=512 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b128x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x16_u1: levels=2 B1=128 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b512x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x32_u1: levels=2 B1=512 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b128x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x8_u1: levels=2 B1=128 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b512x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x4_u1: levels=2 B1=512 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b512x64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x64_u1: levels=2 B1=512 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b512x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x8_u1: levels=2 B1=512 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r1 t2_b64x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b64x16_u1: levels=2 B1=64 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b64x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b64x8_u1: levels=2 B1=64 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b64x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b64x16_u1: levels=2 B1=64 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b512x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x8_u1: levels=2 B1=512 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b64x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b64x32_u1: levels=2 B1=64 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b256x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x4_u1: levels=2 B1=256 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b1024x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x16_u1: levels=2 B1=1024 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b128x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x16_u1: levels=2 B1=128 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b512x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x16_u1: levels=2 B1=512 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b256x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x32_u1: levels=2 B1=256 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b1024x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x16_u1: levels=2 B1=1024 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b256x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x16_u1: levels=2 B1=256 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b128x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x4_u1: levels=2 B1=128 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b128x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x4_u1: levels=2 B1=128 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b1024x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x32_u1: levels=2 B1=1024 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b256x64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x64_u1: levels=2 B1=256 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b64x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b64x16_u1: levels=2 B1=64 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b128x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x32_u1: levels=2 B1=128 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b1024x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x32_u1: levels=2 B1=1024 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b512x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x8_u1: levels=2 B1=512 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b1024x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x8_u1: levels=2 B1=1024 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b256x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b1024x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x4_u1: levels=2 B1=1024 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b1024x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x4_u1: levels=2 B1=1024 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b512x16_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x16_u1: levels=2 B1=512 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b128x64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x64_u1: levels=2 B1=128 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b64x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b64x8_u1: levels=2 B1=64 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b256x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x16_u1: levels=2 B1=256 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b256x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x32_u1: levels=2 B1=256 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b1024x64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x64_u1: levels=2 B1=1024 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b512x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x32_u1: levels=2 B1=512 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b128x16_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x16_u1: levels=2 B1=128 B2=16 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b64x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b64x4_u1: levels=2 B1=64 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b256x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x4_u1: levels=2 B1=256 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b64x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b64x4_u1: levels=2 B1=64 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b256x64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x64_u1: levels=2 B1=256 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b1024x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b1024x8_u1: levels=2 B1=1024 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b512x64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x64_u1: levels=2 B1=512 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b64x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b64x32_u1: levels=2 B1=64 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b512x32_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x32_u1: levels=2 B1=512 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b512x4_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b512x4_u1: levels=2 B1=512 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b128x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x8_u1: levels=2 B1=128 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b512x4_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x4_u1: levels=2 B1=512 B2=4 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b128x32_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x32_u1: levels=2 B1=128 B2=32 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b256x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b1024x64_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b1024x64_u1: levels=2 B1=1024 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b512x64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b512x64_u1: levels=2 B1=512 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b128x64_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b128x64_u1: levels=2 B1=128 B2=64 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### B r2 t2_b128x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b128x8_u1: levels=2 B1=128 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u4p n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u4p: levels=1 B1=8 unroll=4 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u4p n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u4p: levels=1 B1=8 unroll=4 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u8 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u8: levels=2 B1=256 B2=8 unroll=8 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u2p n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u2p: levels=2 B1=256 B2=8 unroll=2 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u8p n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u8p: levels=1 B1=8 unroll=8 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u4p n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u4p: levels=2 B1=256 B2=8 unroll=4 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u8 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u8: levels=1 B1=8 unroll=8 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u2 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u8p n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u8p: levels=2 B1=256 B2=8 unroll=8 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u2p n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2p: levels=1 B1=8 unroll=2 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u2 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u2: levels=2 B1=256 B2=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u8 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u8: levels=1 B1=8 unroll=8 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u4p n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u4p: levels=2 B1=256 B2=8 unroll=4 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u4 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u4: levels=2 B1=256 B2=8 unroll=4 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u2 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u2: levels=2 B1=256 B2=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u8 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u8: levels=2 B1=256 B2=8 unroll=8 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u2 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u4 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u4: levels=1 B1=8 unroll=4 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u2p n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2p: levels=1 B1=8 unroll=2 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u8p n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u8p: levels=1 B1=8 unroll=8 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u8p n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u8p: levels=2 B1=256 B2=8 unroll=8 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u2p n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u2p: levels=2 B1=256 B2=8 unroll=2 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t2_b256x8_u4 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u4: levels=2 B1=256 B2=8 unroll=4 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r0 t1_b8_u4 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u4: levels=1 B1=8 unroll=4 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u2 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u4 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u4: levels=2 B1=256 B2=8 unroll=4 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u4p n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u4p: levels=1 B1=8 unroll=4 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u8 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u8: levels=1 B1=8 unroll=8 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u8p n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u8p: levels=1 B1=8 unroll=8 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u4 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u4: levels=1 B1=8 unroll=4 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u2p n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2p: levels=1 B1=8 unroll=2 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u2 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u2: levels=2 B1=256 B2=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u4 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u4: levels=2 B1=256 B2=8 unroll=4 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u4 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u4: levels=1 B1=8 unroll=4 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u8 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u8: levels=2 B1=256 B2=8 unroll=8 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u8p n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u8p: levels=2 B1=256 B2=8 unroll=8 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u8 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u8: levels=2 B1=256 B2=8 unroll=8 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u8p n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u8p: levels=1 B1=8 unroll=8 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u4p n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u4p: levels=2 B1=256 B2=8 unroll=4 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u2p n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u2p: levels=2 B1=256 B2=8 unroll=2 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u2 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u8 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u8: levels=1 B1=8 unroll=8 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u2 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u2: levels=2 B1=256 B2=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u4p n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u4p: levels=1 B1=8 unroll=4 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u4p n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u4p: levels=2 B1=256 B2=8 unroll=4 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t1_b8_u2p n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2p: levels=1 B1=8 unroll=2 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u8p n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u8p: levels=2 B1=256 B2=8 unroll=8 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r1 t2_b256x8_u2p n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u2p: levels=2 B1=256 B2=8 unroll=2 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u2p n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u2p: levels=2 B1=256 B2=8 unroll=2 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u8p n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u8p: levels=2 B1=256 B2=8 unroll=8 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u4 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u4: levels=1 B1=8 unroll=4 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u8p n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u8p: levels=1 B1=8 unroll=8 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u2 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u2: levels=2 B1=256 B2=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u2p n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2p: levels=1 B1=8 unroll=2 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u8p n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u8p: levels=1 B1=8 unroll=8 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u8 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u8: levels=2 B1=256 B2=8 unroll=8 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u4p n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u4p: levels=1 B1=8 unroll=4 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u4p n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u4p: levels=2 B1=256 B2=8 unroll=4 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u2 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u2p n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2p: levels=1 B1=8 unroll=2 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u2 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2: levels=1 B1=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u4 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u4: levels=2 B1=256 B2=8 unroll=4 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u4 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u4: levels=1 B1=8 unroll=4 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u8p n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u8p: levels=2 B1=256 B2=8 unroll=8 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u8 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u8: levels=2 B1=256 B2=8 unroll=8 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u2p n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u2p: levels=2 B1=256 B2=8 unroll=2 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u8 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u8: levels=1 B1=8 unroll=8 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u4 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u4: levels=2 B1=256 B2=8 unroll=4 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u1: levels=1 B1=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u4p n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u4p: levels=2 B1=256 B2=8 unroll=4 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u2 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u2: levels=2 B1=256 B2=8 unroll=2 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u4p n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u4p: levels=1 B1=8 unroll=4 (pragma) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u1 n=1024 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t2_b256x8_u1 n=4096 t=1 exit=0
+# backend: generated kernel t2_b256x8_u1: levels=2 B1=256 B2=8 unroll=1 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### C r2 t1_b8_u8 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u8: levels=1 B1=8 unroll=8 (explicit) omp=none; serial build
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic1_t4 n=4096 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic1_t2 n=4096 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic_t4 n=4096 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompcollapse_t1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompcollapse_t2 n=1024 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompcollapse_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic1_t1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic1_t1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic1_t4 n=1024 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompcollapse_t4 n=4096 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic_t4 n=1024 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompcollapse_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompcollapse_t2 n=4096 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompcollapse_t4 n=1024 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic1_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic_t2 n=4096 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic_t1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic1_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic_t2 n=1024 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompcollapse_t1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic1_t2 n=1024 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r0 t1_b8_u2_ompstatic_t1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic_t1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic1_t1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompcollapse_t4 n=1024 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic1_t2 n=4096 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompcollapse_t2 n=1024 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic_t1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic_t2 n=4096 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompcollapse_t1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic1_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompcollapse_t1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic_t2 n=1024 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompcollapse_t4 n=4096 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic1_t1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic_t4 n=4096 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompcollapse_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic1_t4 n=1024 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic1_t2 n=1024 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic_t4 n=1024 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic1_t4 n=4096 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompstatic1_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompcollapse_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r1 t1_b8_u2_ompcollapse_t2 n=4096 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompcollapse_t2 n=1024 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompcollapse_t4 n=4096 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic1_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic_t4 n=1024 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic1_t1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic_t4 n=4096 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic_t2 n=1024 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic_t2 n=4096 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic1_t4 n=4096 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompcollapse_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompcollapse_t1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompcollapse_t2 n=4096 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic1_t1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic1_t2 n=4096 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompcollapse_t4 n=1024 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic1_t4 n=1024 t=4 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=4
+# threads_requested: 4
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic1_t2 n=1024 t=2 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=2
+# threads_requested: 2
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompcollapse_t6 n=4096 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic_t1 n=1024 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic1_t6 n=1024 t=6 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic1: levels=1 B1=8 unroll=2 (explicit) omp=static1; OpenMP build, omp_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompcollapse_t1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompcollapse: levels=1 B1=8 unroll=2 (explicit) omp=collapse; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### D r2 t1_b8_u2_ompstatic_t1 n=4096 t=1 exit=0
+# backend: generated kernel t1_b8_u2_ompstatic: levels=1 B1=8 unroll=2 (explicit) omp=static; OpenMP build, omp_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
