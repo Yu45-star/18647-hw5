@@ -1,0 +1,6 @@
+# Python is used only for experiment orchestration and plotting (Part 1).
+# Verified on ece000 (Python 3.11): numpy 2.4.6, pandas 3.1.1, matplotlib 3.11.2.
+# Scripts are also compatible with Python 3.9 + pandas 2.x for local use.
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7

@@ -1,0 +1,18 @@
+# build outputs and binaries
+build/
+*.o
+*.out
+# Python / environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+# OS / editor
+.DS_Store
+.vscode/
+# bulky compiler records (remarks .txt and .s files are kept)
+*.opt.yaml
+# macOS development assembly is not part of the reported analysis
+part1/assembly/local_*
+# smoke-run results are scratch; tune/final results are committed
+part1/results/smoke_*/
