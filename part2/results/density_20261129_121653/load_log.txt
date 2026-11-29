@@ -1,0 +1,16 @@
+round 0 start: 12:16:58 up 47 days, 22:41,  8 users,  load average: 3.51, 3.19, 3.07
+round 0 end:   12:17:00 up 47 days, 22:41,  8 users,  load average: 3.55, 3.20, 3.08
+round 1 start: 12:17:00 up 47 days, 22:41,  8 users,  load average: 3.55, 3.20, 3.08
+round 1 end:   12:17:03 up 47 days, 22:42,  8 users,  load average: 3.55, 3.20, 3.08
+round 2 start: 12:17:03 up 47 days, 22:42,  8 users,  load average: 3.55, 3.20, 3.08
+round 2 end:   12:17:05 up 47 days, 22:42,  8 users,  load average: 3.59, 3.21, 3.08
+round 3 start: 12:17:05 up 47 days, 22:42,  8 users,  load average: 3.59, 3.21, 3.08
+round 3 end:   12:17:07 up 47 days, 22:42,  8 users,  load average: 3.59, 3.21, 3.08
+round 4 start: 12:17:07 up 47 days, 22:42,  8 users,  load average: 3.59, 3.21, 3.08
+round 4 end:   12:17:09 up 47 days, 22:42,  8 users,  load average: 3.70, 3.24, 3.09
+round 5 start: 12:17:09 up 47 days, 22:42,  8 users,  load average: 3.70, 3.24, 3.09
+round 5 end:   12:17:12 up 47 days, 22:42,  8 users,  load average: 3.70, 3.24, 3.09
+round 6 start: 12:17:12 up 47 days, 22:42,  8 users,  load average: 3.70, 3.24, 3.09
+round 6 end:   12:17:14 up 47 days, 22:42,  8 users,  load average: 3.70, 3.24, 3.09
+round 7 start: 12:17:14 up 47 days, 22:42,  8 users,  load average: 3.70, 3.24, 3.09
+round 7 end:   12:17:16 up 47 days, 22:42,  8 users,  load average: 3.73, 3.26, 3.10
