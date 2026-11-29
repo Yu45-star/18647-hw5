@@ -1,0 +1,590 @@
+### round=0 mkl n=64 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=256 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=128 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=64 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=6000 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl_par n=1024 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=16384 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=16384 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=4096 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl_par n=512 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=512 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=4096 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=1024 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=32 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl_par n=64 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=16384 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=1000 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=2048 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl_par n=16384 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=16384 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=8192 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=2048 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=512 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=6000 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl_par n=4096 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=2048 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl_par n=8192 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=1000 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=128 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=1000 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=2048 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl_par n=256 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=512 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=32 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=1024 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=128 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl_par n=128 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl_par n=2048 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl_par n=32 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=3000 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=512 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=8192 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=3000 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=256 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=3000 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=128 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=32 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=6000 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=32 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=32 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=3000 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=1000 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=16384 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl_par n=512 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=512 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=32 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl_par n=32 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl_par n=256 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=3000 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=1000 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=256 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=512 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=6000 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl_par n=16384 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=2048 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=128 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl_par n=2048 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=32 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=2048 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=4096 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=32 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl_par n=8192 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=128 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=4096 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl_par n=4096 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=8192 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=128 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=3000 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=1024 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=128 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=8192 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl_par n=64 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=1000 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=64 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=6000 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=512 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=64 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=2048 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl_par n=1024 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=2048 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=16384 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl_par n=128 cpus=0,2,4,6,8,10 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=6
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=16384 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=16384 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=6000 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=256 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=512 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=1024 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+

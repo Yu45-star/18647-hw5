@@ -1,0 +1,13 @@
+variant,kind,threads,flags,n_flags,geomean_speedup_vs_gcc_o1,speedup_n64,speedup_n256,speedup_n1024,speedup_n4096,speedup_n8192,selected,rank_serial
+gcc_o2_native,serial,1,-O2 -march=native,2,1.0238,1.1481,0.9922,0.9742,1.0062,1.0074,1,1.0
+gcc_novec,serial,1,-O3 -march=native -fno-tree-vectorize,3,1.0229,1.1171,0.9752,1.0261,0.9964,1.0052,0,2.0
+clang_unroll,serial,1,-O3 -march=native -funroll-loops,3,1.0121,1.072,0.9091,1.0962,0.9958,0.9984,0,3.0
+gcc_native,serial,1,-O3 -march=native,2,1.0066,1.071,0.9147,1.0619,0.9933,1.0001,0,4.0
+gcc_o1,serial,1,-O1,1,1.0,1.0,1.0,1.0,1.0,1.0,0,
+gcc_o3,serial,1,-O3,1,0.9956,1.0034,0.9113,1.0721,0.999,0.9987,0,5.0
+gcc_graphite,serial,1,-O3 -march=native -floop-nest-optimize,3,0.9947,1.0699,0.9153,0.9995,0.9959,0.999,0,6.0
+clang_o3,serial,1,-O3,1,0.9912,0.9814,0.9096,1.0796,0.9954,0.9976,0,7.0
+gcc_unroll,serial,1,-O3 -march=native -funroll-loops,3,0.9869,0.9616,0.9114,1.0764,0.9955,0.997,0,8.0
+clang_native,serial,1,-O3 -march=native,2,0.9867,0.9776,0.9104,1.0509,0.9978,1.002,0,9.0
+gcc_auto_parallel,parallel,6,-O3 -march=native -ftree-parallelize-loops=6,3,2.2369,0.521,2.7982,3.668,3.2381,3.2342,0,
+mkl,library,1,-O2 -I/afs/ece.cmu.edu/usr/yzeng2/hw5/hw5-env/include,2,6.3078,3.232,6.4735,3.3049,12.8718,11.2197,0,

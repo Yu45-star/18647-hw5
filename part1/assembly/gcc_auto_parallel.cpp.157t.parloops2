@@ -1,0 +1,579 @@
+
+;; Function transpose (_Z9transposePKdPdm, funcdef_no=1351, decl_uid=30084, cgraph_uid=487, symbol_order=933)
+
+Trying loop 1 as candidate
+loop 1 is not innermost
+Analyzing # of iterations of loop 1
+  exit condition [1, + , 1](no_overflow) < n_15(D)
+  bounds on difference of bases: 0 ... 18446744073709551614
+  result:
+    # of iterations n_15(D) + 18446744073709551615, bounded by 0xfffffffffffffffe
+Statement (exit)if (n_15(D) <= i_20)
+ is executed at most n_15(D) + 18446744073709551615 (bounded by 0xfffffffffffffffe) + 1 times in loop 1.
+Induction variable (double * restrict) B_17(D) + 8 * iteration does not wrap in statement _8 = B_17(D) + _7;
+ in loop 1.
+Statement _8 = B_17(D) + _7;
+ is executed at most 2305843009213693950 (bounded by 2305843009213693950) + 1 times in loop 1.
+Analyzing # of iterations of loop 1
+  exit condition [1, + , 1](no_overflow) < n_15(D)
+  bounds on difference of bases: 0 ... 18446744073709551614
+  result:
+    # of iterations n_15(D) + 18446744073709551615, bounded by 0xfffffffffffffffe
+part1/src/transpose.cpp:8:6: note: === vect_analyze_loop_form ===
+part1/src/transpose.cpp:8:6: note: === vect_analyze_loop_form ===
+part1/src/transpose.cpp:8:6: note: === get_loop_niters ===
+Analyzing # of iterations of loop 2
+  exit condition [1, + , 1](no_overflow) < n_15(D)
+  bounds on difference of bases: 0 ... 18446744073709551614
+  result:
+    # of iterations n_15(D) + 18446744073709551615, bounded by 0xfffffffffffffffe
+part1/src/transpose.cpp:8:6: note: Considering outer-loop vectorization.
+part1/src/transpose.cpp:8:6: note: === get_loop_niters ===
+Analyzing # of iterations of loop 1
+  exit condition [1, + , 1](no_overflow) < n_15(D)
+  bounds on difference of bases: 0 ... 18446744073709551614
+  result:
+    # of iterations n_15(D) + 18446744073709551615, bounded by 0xfffffffffffffffe
+part1/src/transpose.cpp:8:6: note: Symbolic number of iterations is n_15(D)
+Considering loop 1
+loop NOT innermost
+Creating dr for *_4
+analyze_innermost: success.
+	base_address: (const double *) A_16(D) + (sizetype) (_1 * 8)
+	offset from base address: 0
+	constant offset from base address: 0
+	step: 8
+	base alignment: 8
+	base misalignment: 0
+	offset alignment: 256
+	step alignment: 8
+	base_object: *A_16(D)
+	Access function 0: {{0B, +, n_15(D) * 8}_1, +, 8}_2
+Creating dr for *_8
+analyze_innermost: success.
+	base_address: (double *) B_17(D) + (sizetype) (i_25 * 8)
+	offset from base address: 0
+	constant offset from base address: 0
+	step: (ssizetype) (n_15(D) * 8)
+	base alignment: 8
+	base misalignment: 0
+	offset alignment: 256
+	step alignment: 8
+	base_object: *B_17(D)
+	Access function 0: {{0B, +, 8}_1, +, n_15(D) * 8}_2
+(compute_affine_dependence
+  stmt_a: _9 = *_4;
+  stmt_b: *_8 = _9;
+) -> no dependence
+(compute_affine_dependence
+  stmt_a: _9 = *_4;
+  stmt_b: _9 = *_4;
+(analyze_overlapping_iterations 
+  (chrec_a = {{0B, +, n_15(D) * 8}_1, +, 8}_2)
+  (chrec_b = {{0B, +, n_15(D) * 8}_1, +, 8}_2)
+  (overlap_iterations_a = [0])
+  (overlap_iterations_b = [0]))
+)
+(compute_affine_dependence
+  stmt_a: *_8 = _9;
+  stmt_b: *_8 = _9;
+(analyze_overlapping_iterations 
+  (chrec_a = {{0B, +, 8}_1, +, n_15(D) * 8}_2)
+  (chrec_b = {{0B, +, 8}_1, +, n_15(D) * 8}_2)
+  (overlap_iterations_a = [0])
+  (overlap_iterations_b = [0]))
+)
+(Data Dep: 
+#(Data Ref: 
+#  bb: 4 
+#  stmt: _9 = *_4;
+#  ref: *_4;
+#  base_object: *A_16(D);
+#  Access function 0: {{0B, +, n_15(D) * 8}_1, +, 8}_2
+#)
+#(Data Ref: 
+#  bb: 4 
+#  stmt: *_8 = _9;
+#  ref: *_8;
+#  base_object: *B_17(D);
+#  Access function 0: {{0B, +, 8}_1, +, n_15(D) * 8}_2
+#)
+    (no dependence)
+)
+(Data Dep: 
+#(Data Ref: 
+#  bb: 4 
+#  stmt: _9 = *_4;
+#  ref: *_4;
+#  base_object: *A_16(D);
+#  Access function 0: {{0B, +, n_15(D) * 8}_1, +, 8}_2
+#)
+#(Data Ref: 
+#  bb: 4 
+#  stmt: _9 = *_4;
+#  ref: *_4;
+#  base_object: *A_16(D);
+#  Access function 0: {{0B, +, n_15(D) * 8}_1, +, 8}_2
+#)
+  access_fn_A: {{0B, +, n_15(D) * 8}_1, +, 8}_2
+  access_fn_B: {{0B, +, n_15(D) * 8}_1, +, 8}_2
+
+ (subscript 
+  iterations_that_access_an_element_twice_in_A: [0]
+  last_conflict: scev_not_known
+  iterations_that_access_an_element_twice_in_B: [0]
+  last_conflict: scev_not_known
+  (Subscript distance: 0 ))
+  inner loop index: 0
+  loop nest: (1 2 )
+  distance_vector:   0   0 
+  direction_vector:     =    =
+)
+(Data Dep: 
+#(Data Ref: 
+#  bb: 4 
+#  stmt: *_8 = _9;
+#  ref: *_8;
+#  base_object: *B_17(D);
+#  Access function 0: {{0B, +, 8}_1, +, n_15(D) * 8}_2
+#)
+#(Data Ref: 
+#  bb: 4 
+#  stmt: *_8 = _9;
+#  ref: *_8;
+#  base_object: *B_17(D);
+#  Access function 0: {{0B, +, 8}_1, +, n_15(D) * 8}_2
+#)
+  access_fn_A: {{0B, +, 8}_1, +, n_15(D) * 8}_2
+  access_fn_B: {{0B, +, 8}_1, +, n_15(D) * 8}_2
+
+ (subscript 
+  iterations_that_access_an_element_twice_in_A: [0]
+  last_conflict: scev_not_known
+  iterations_that_access_an_element_twice_in_B: [0]
+  last_conflict: scev_not_known
+  (Subscript distance: 0 ))
+  inner loop index: 0
+  loop nest: (1 2 )
+  distance_vector:   0   0 
+  direction_vector:     =    =
+)
+  SUCCESS: may be parallelized
+part1/src/transpose.cpp:9:31: note: parallelizing outer loop 1
+
+Updating SSA:
+Registering new PHI nodes in block #17
+Registering new PHI nodes in block #11
+Registering new PHI nodes in block #18
+Registering new PHI nodes in block #3
+Updating SSA information for statement _1 = n_15(D) * i_25;
+Registering new PHI nodes in block #4
+Updating SSA information for statement _2 = _1 + j_26;
+Updating SSA information for statement _3 = _2 * 8;
+Updating SSA information for statement _4 = A_16(D) + _3;
+Updating SSA information for statement _5 = n_15(D) * j_26;
+Updating SSA information for statement _6 = _5 + i_25;
+Updating SSA information for statement _7 = _6 * 8;
+Updating SSA information for statement _8 = B_17(D) + _7;
+Updating SSA information for statement _9 = *_4;
+Updating SSA information for statement *_8 = _9;
+Updating SSA information for statement j_19 = j_26 + 1;
+Updating SSA information for statement if (n_15(D) <= j_19)
+Registering new PHI nodes in block #5
+Updating SSA information for statement i_20 = i_25 + 1;
+Updating SSA information for statement if (n_15(D) <= i_20)
+Registering new PHI nodes in block #8
+Registering new PHI nodes in block #9
+Registering new PHI nodes in block #19
+Registering new PHI nodes in block #12
+Updating SSA information for statement _47 = n_15(D) * i_25;
+Registering new PHI nodes in block #13
+Updating SSA information for statement _34 = _1 + j_26;
+Updating SSA information for statement _33 = _2 * 8;
+Updating SSA information for statement _32 = A_16(D) + _3;
+Updating SSA information for statement _31 = n_15(D) * j_26;
+Updating SSA information for statement _30 = _5 + i_25;
+Updating SSA information for statement _24 = _6 * 8;
+Updating SSA information for statement _23 = B_17(D) + _7;
+Updating SSA information for statement _22 = *_4;
+Updating SSA information for statement *_8 = _9;
+Updating SSA information for statement j_13 = j_26 + 1;
+Updating SSA information for statement if (n_15(D) <= j_19)
+Registering new PHI nodes in block #14
+Registering new PHI nodes in block #15
+Updating SSA information for statement i_12 = i_25 + 1;
+Updating SSA information for statement if (n_15(D) <= i_20)
+Registering new PHI nodes in block #16
+
+SSA replacement table
+N_i -> { O_1 ... O_j } means that N_i replaces O_1, ..., O_j
+
+i_12 -> { i_20 }
+j_13 -> { j_19 }
+.MEM_21 -> { .MEM_18 }
+_22 -> { _9 }
+_23 -> { _8 }
+_24 -> { _7 }
+_30 -> { _6 }
+_31 -> { _5 }
+_32 -> { _4 }
+_33 -> { _3 }
+_34 -> { _2 }
+.MEM_45 -> { .MEM_29 }
+j_46 -> { j_26 }
+_47 -> { _1 }
+.MEM_48 -> { .MEM_28 }
+i_49 -> { i_25 }
+Incremental SSA update started at block: 17
+Number of blocks in CFG: 20
+Number of blocks to update: 13 ( 65%)
+Affected blocks: 3 4 5 8 9 11 12 13 14 15 16 18 19
+
+
+;; Created LCSSA PHI: .MEM_44 = PHI <.MEM_18(4)>
+
+Updating SSA:
+Registering new PHI nodes in block #17
+Registering new PHI nodes in block #11
+Registering new PHI nodes in block #18
+Registering new PHI nodes in block #3
+Registering new PHI nodes in block #4
+Updating SSA information for statement *_8 = _9;
+Registering new PHI nodes in block #5
+Registering new PHI nodes in block #8
+Registering new PHI nodes in block #9
+Registering new PHI nodes in block #19
+Registering new PHI nodes in block #12
+Registering new PHI nodes in block #13
+Registering new PHI nodes in block #14
+Registering new PHI nodes in block #15
+Registering new PHI nodes in block #16
+
+SSA replacement table
+N_i -> { O_1 ... O_j } means that N_i replaces O_1, ..., O_j
+
+.MEM_44 -> { .MEM_18 }
+Incremental SSA update started at block: 17
+Number of blocks in CFG: 20
+Number of blocks to update: 6 ( 30%)
+Affected blocks: 3 4 5 8 9 11
+
+
+alternative exit-first loop transform succeeded for loop 1
+Skipping loop 2 as inner loop of parallelized loop
+
+Updating SSA:
+Registering new PHI nodes in block #0
+Registering new PHI nodes in block #2
+Registering new PHI nodes in block #7
+Registering new PHI nodes in block #17
+Registering new PHI nodes in block #18
+Updating SSA information for statement .paral_data_store.6.n = n_15(D);
+Updating SSA information for statement .paral_data_store.6.A = A_16(D);
+Updating SSA information for statement .paral_data_store.6.B = B_17(D);
+Registering new PHI nodes in block #22
+Updating SSA information for statement n.0_39 = .paral_data_load.7_37->n;
+Updating SSA information for statement A.3_40 = .paral_data_load.7_37->A;
+Updating SSA information for statement B.4_35 = .paral_data_load.7_37->B;
+Registering new PHI nodes in block #24
+Registering new PHI nodes in block #20
+Registering new PHI nodes in block #3
+Registering new PHI nodes in block #4
+Updating SSA information for statement _9 = *_4;
+Updating SSA information for statement *_8 = _9;
+Registering new PHI nodes in block #9
+Registering new PHI nodes in block #5
+Registering new PHI nodes in block #8
+Registering new PHI nodes in block #26
+Registering new PHI nodes in block #25
+Registering new PHI nodes in block #23
+Registering new PHI nodes in block #21
+Registering new PHI nodes in block #19
+Registering new PHI nodes in block #12
+Registering new PHI nodes in block #13
+Updating SSA information for statement _22 = *_32;
+Updating SSA information for statement *_23 = _22;
+Registering new PHI nodes in block #14
+Registering new PHI nodes in block #15
+Registering new PHI nodes in block #16
+Registering new PHI nodes in block #11
+Registering new PHI nodes in block #6
+Updating SSA information for statement return;
+
+Symbols to be put in SSA form
+{ D.33454 }
+Incremental SSA update started at block: 0
+Number of blocks in CFG: 27
+Number of blocks to update: 25 ( 93%)
+Affected blocks: 0 2 3 4 5 6 7 8 9 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26
+
+
+transpose (const double * restrict A, double * restrict B, size_t n)
+{
+  struct  * .paral_data_load.7;
+  struct  .paral_data_store.6;
+  double * restrict B.4;
+  const double * restrict A.3;
+  size_t j.2;
+  size_t i.1;
+  size_t n.0;
+  size_t j;
+  size_t i;
+  long unsigned int _1;
+  long unsigned int _2;
+  long unsigned int _3;
+  const double * _4;
+  long unsigned int _5;
+  long unsigned int _6;
+  long unsigned int _7;
+  double * _8;
+  double _9;
+  unsigned long ivtmp_10;
+  unsigned long ivtmp_11;
+  double _22;
+  double * _23;
+  long unsigned int _24;
+  long unsigned int _30;
+  long unsigned int _31;
+  const double * _32;
+  long unsigned int _33;
+  long unsigned int _34;
+  unsigned long ivtmp_43;
+  long unsigned int _47;
+  long unsigned int _50;
+  unsigned long ivtmp_52;
+
+  <bb 2> [local count: 14598063]:
+  if (n_15(D) == 0)
+    goto <bb 6>; [11.00%]
+  else
+    goto <bb 7>; [89.00%]
+
+  <bb 7> [local count: 12992276]:
+  _50 = n_15(D) + 18446744073709551615;
+
+  <bb 17> [local count: 12992276]:
+  if (_50 > 10)
+    goto <bb 18>; [80.00%]
+  else
+    goto <bb 19>; [20.00%]
+
+  <bb 18> [local count: 10393821]:
+  .paral_data_store.6.n = n_15(D);
+  .paral_data_store.6.A = A_16(D);
+  .paral_data_store.6.B = B_17(D);
+  #pragma omp parallel num_threads(6) [child fn: transpose._loopfn.0 (.paral_data_store.6)]
+  goto <bb 22>; [100.00%]
+
+  <bb 3> [local count: 94489281]:
+  # ivtmp_11 = PHI <ivtmp_43(20)>
+  i.1_25 = ivtmp_11;
+  _1 = n.0_39 * i.1_25;
+
+  <bb 4> [local count: 764504183]:
+  # j.2_26 = PHI <j.2_19(9), 0(3)>
+  _2 = _1 + j.2_26;
+  _3 = _2 * 8;
+  _4 = A.3_40 + _3;
+  _5 = n.0_39 * j.2_26;
+  _6 = _5 + i.1_25;
+  _7 = _6 * 8;
+  _8 = B.4_35 + _7;
+  _9 = *_4;
+  *_8 = _9;
+  j.2_19 = j.2_26 + 1;
+  if (n.0_39 <= j.2_19)
+    goto <bb 5>; [11.00%]
+  else
+    goto <bb 9>; [89.00%]
+
+  <bb 9> [local count: 680408724]:
+  goto <bb 4>; [100.00%]
+
+  <bb 5> [local count: 94489281]:
+  i.1_20 = i.1_25 + 1;
+  goto <bb 8>; [100.00%]
+
+  <bb 22> [local count: 10393821]:
+  .paral_data_param_38 = &.paral_data_store.6;
+  .paral_data_load.7_37 = (struct  *) .paral_data_param_38;
+  n.0_39 = .paral_data_load.7_37->n;
+  A.3_40 = .paral_data_load.7_37->A;
+  B.4_35 = .paral_data_load.7_37->B;
+
+  <bb 24> [local count: 10393821]:
+  #pragma omp for schedule(static)
+  for (ivtmp_52 = 0; ivtmp_52 < n.0_39; ivtmp_52 =  + 1)
+
+  <bb 20> [local count: 94489281]:
+  # ivtmp_43 = PHI <ivtmp_10(26), ivtmp_52(24)>
+  goto <bb 3>; [100.00%]
+
+  <bb 8> [local count: 84095460]:
+  #pragma omp continue (ivtmp_10, ivtmp_43)
+  goto <bb 25>; [100.00%]
+
+  <bb 26> [local count: 84095460]:
+  goto <bb 20>; [100.00%]
+
+  <bb 19> [local count: 2598455]:
+
+  <bb 12> [local count: 23622320]:
+  # i_49 = PHI <0(19), i_12(16)>
+  _47 = n_15(D) * i_49;
+
+  <bb 13> [local count: 191126041]:
+  # j_46 = PHI <0(12), j_13(14)>
+  _34 = _47 + j_46;
+  _33 = _34 * 8;
+  _32 = A_16(D) + _33;
+  _31 = n_15(D) * j_46;
+  _30 = _31 + i_49;
+  _24 = _30 * 8;
+  _23 = B_17(D) + _24;
+  _22 = *_32;
+  *_23 = _22;
+  j_13 = j_46 + 1;
+  if (n_15(D) <= j_13)
+    goto <bb 15>; [11.00%]
+  else
+    goto <bb 14>; [89.00%]
+
+  <bb 14> [local count: 170102176]:
+  goto <bb 13>; [100.00%]
+
+  <bb 15> [local count: 23622320]:
+  i_12 = i_49 + 1;
+  if (n_15(D) <= i_12)
+    goto <bb 11>; [11.00%]
+  else
+    goto <bb 16>; [89.00%]
+
+  <bb 16> [local count: 21023865]:
+  goto <bb 12>; [100.00%]
+
+  <bb 25> [local count: 10393821]:
+  #pragma omp return(nowait)
+
+  <bb 23> [local count: 10393821]:
+  #pragma omp return
+
+  <bb 21> [local count: 10393821]:
+
+  <bb 11> [local count: 12992276]:
+
+  <bb 6> [local count: 14598063]:
+  return;
+
+}
+
+
+
+;; Function transpose._loopfn.0 (transpose._loopfn.0, funcdef_no=1804, decl_uid=33475, cgraph_uid=0, symbol_order=1418)
+
+transpose._loopfn.0 (void * .paral_data_param)
+{
+  size_t j.2;
+  size_t i.1;
+  unsigned long tt.9;
+  unsigned long q.8;
+  double * restrict B.4;
+  const double * restrict A.3;
+  size_t n.0;
+  struct  * .paral_data_load.7;
+  int _7;
+  unsigned long _8;
+  int _9;
+  unsigned long _10;
+  unsigned long _17;
+  unsigned long _18;
+  unsigned long _19;
+  unsigned long ivtmp_21;
+  long unsigned int _25;
+  long unsigned int _28;
+  long unsigned int _29;
+  const double * _30;
+  long unsigned int _31;
+  long unsigned int _32;
+  long unsigned int _33;
+  double * _34;
+  double _35;
+
+  <bb 2> [local count: 10393821]:
+  n.0_4 = MEM[(struct  *).paral_data_param_1(D)].n;
+  A.3_5 = MEM[(struct  *).paral_data_param_1(D)].A;
+  B.4_6 = MEM[(struct  *).paral_data_param_1(D)].B;
+  if (n.0_4 != 0)
+    goto <bb 4>; [99.95%]
+  else
+    goto <bb 3>; [0.05%]
+
+  <bb 3> [local count: 94494478]:
+  return;
+
+  <bb 4> [local count: 10393821]:
+  _7 = __builtin_omp_get_num_threads ();
+  _8 = (unsigned long) _7;
+  _9 = __builtin_omp_get_thread_num ();
+  _10 = (unsigned long) _9;
+  q.8_11 = n.0_4 / _8;
+  tt.9_12 = n.0_4 % _8;
+  if (_10 < tt.9_12)
+    goto <bb 9>; [25.00%]
+  else
+    goto <bb 5>; [75.00%]
+
+  <bb 5> [local count: 10393821]:
+  # q.8_13 = PHI <q.8_14(9), q.8_11(4)>
+  # tt.9_15 = PHI <0(9), tt.9_12(4)>
+  _17 = _10 * q.8_13;
+  _18 = tt.9_15 + _17;
+  _19 = q.8_13 + _18;
+  if (_18 >= _19)
+    goto <bb 3>; [0.00%]
+  else
+    goto <bb 10>; [100.00%]
+
+  <bb 10> [local count: 10393821]:
+
+  <bb 6> [local count: 94489281]:
+  # ivtmp_21 = PHI <i.1_36(11), _18(10)>
+  _25 = n.0_4 * ivtmp_21;
+
+  <bb 7> [local count: 764504183]:
+  # j.2_26 = PHI <j.2_27(12), 0(6)>
+  _28 = _25 + j.2_26;
+  _29 = _28 * 8;
+  _30 = A.3_5 + _29;
+  _31 = n.0_4 * j.2_26;
+  _32 = ivtmp_21 + _31;
+  _33 = _32 * 8;
+  _34 = B.4_6 + _33;
+  _35 = *_30;
+  *_34 = _35;
+  j.2_27 = j.2_26 + 1;
+  if (n.0_4 <= j.2_27)
+    goto <bb 8>; [11.00%]
+  else
+    goto <bb 12>; [89.00%]
+
+  <bb 12> [local count: 680408723]:
+  goto <bb 7>; [100.00%]
+
+  <bb 8> [local count: 94489281]:
+  i.1_36 = ivtmp_21 + 1;
+  if (_19 > i.1_36)
+    goto <bb 11>; [100.00%]
+  else
+    goto <bb 3>; [100.00%]
+
+  <bb 11> [local count: 94489281]:
+  goto <bb 6>; [100.00%]
+
+  <bb 9> [local count: 10393821]:
+  q.8_14 = q.8_11 + 1;
+  goto <bb 5>; [100.00%]
+
+}
+
+

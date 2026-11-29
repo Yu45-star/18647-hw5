@@ -1,0 +1,13 @@
+HW5 Part 1: dense transpose, median effective bandwidth (GB/s = 1e9 B/s)
+
+N,"Baseline: GCC -O1 (1 thread)","Best compiler: GCC -O2 -march=native (1 thread)","Intel MKL mkl_domatcopy (1 thread)","Compiler auto-parallel: GCC -O3 -march=native -ftree-parallelize-loops=6 (6 threads)","Intel MKL mkl_domatcopy (6 threads)"
+32,17.9903,14.6970,49.0361,1.8508,31.8038
+64,11.9098,12.1135,35.2258,5.3920,16.5547
+128,3.8293,3.2398,28.8305,8.4353,37.5188
+256,3.2210,3.3132,20.7019,8.7423,37.4845
+512,2.8889,3.1474,17.5543,12.6302,40.6196
+1024,2.4386,2.1124,9.2451,8.4944,21.1011
+2048,1.0815,1.0715,16.3805,3.3798,29.6276
+4096,1.0974,1.1010,11.5990,3.4807,28.3337
+8192,1.1457,1.1521,12.8603,3.6798,24.8443
+16384,0.7204,0.7214,6.5694,3.3534,22.7741

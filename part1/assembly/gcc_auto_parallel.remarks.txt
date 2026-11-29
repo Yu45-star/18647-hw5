@@ -1,0 +1,84 @@
+part1/src/transpose.cpp:9:31: note: parallelizing outer loop 1
+part1/src/transpose.cpp:9:31: note: not vectorized: not suitable for strided load *_23 = _22;
+part1/src/transpose.cpp:9:31: note: bad data references.
+part1/src/transpose.cpp:10:35: note: Unknown alignment for access: *_23
+part1/src/transpose.cpp:10:35: note: Unknown misalignment, naturally aligned
+part1/src/transpose.cpp:10:35: note: not ssa-name.
+part1/src/transpose.cpp:10:35: note: use not simple.
+part1/src/transpose.cpp:10:35: note: not ssa-name.
+part1/src/transpose.cpp:10:35: note: use not simple.
+part1/src/transpose.cpp:10:35: note: can't use a fully-masked loop because an access isn't contiguous.
+part1/src/transpose.cpp:10:35: note: loop vectorized
+part1/src/transpose.cpp:10:35: note: loop with 2 iterations completely unrolled (header execution count 14501211)
+part1/src/transpose.cpp:8:6: note: loop with 1 iterations completely unrolled (header execution count 14173392)
+part1/src/transpose.cpp:9:31: note: not vectorized: not enough data-refs in basic block.
+part1/src/transpose.cpp:9:31: note: not vectorized: not enough data-refs in basic block.
+part1/src/transpose.cpp:9:31: note: not consecutive access .paral_data_store.6.n = n_15(D);
+part1/src/transpose.cpp:9:31: note: Build SLP failed: unrolling required in basic block SLP
+part1/src/transpose.cpp:9:31: note: not consecutive access .paral_data_store.6.n = n_15(D);
+part1/src/transpose.cpp:9:31: note: misalign = 0 bytes of ref .paral_data_store.6.B
+part1/src/transpose.cpp:9:31: note: basic block vectorized
+part1/src/transpose.cpp:11:32: note: not vectorized: not enough data-refs in basic block.
+part1/src/transpose.cpp:11:26: note: not vectorized: no vectype for stmt: vect__22.16_88 = MEM[(const double *)vectp.15_35];
+ scalar_type: const vector(4) double
+part1/src/transpose.cpp:11:26: note: not consecutive access *ivtmp_97 = _98;
+part1/src/transpose.cpp:11:26: note: not consecutive access *ivtmp_94 = _95;
+part1/src/transpose.cpp:11:26: note: not consecutive access *ivtmp_91 = _92;
+part1/src/transpose.cpp:11:26: note: not consecutive access *_10 = _89;
+part1/src/transpose.cpp:11:26: note: not vectorized: no grouped stores in basic block.
+part1/src/transpose.cpp:11:26: note: not vectorized: no vectype for stmt: vect__22.16_19 = MEM[(const double *)vectp.14_25];
+ scalar_type: const vector(4) double
+part1/src/transpose.cpp:11:26: note: not consecutive access *ivtmp_3 = _2;
+part1/src/transpose.cpp:11:26: note: not consecutive access *ivtmp_44 = _29;
+part1/src/transpose.cpp:11:26: note: not consecutive access *ivtmp_42 = _36;
+part1/src/transpose.cpp:11:26: note: not consecutive access *ivtmp_8 = _5;
+part1/src/transpose.cpp:11:26: note: not vectorized: no grouped stores in basic block.
+part1/src/transpose.cpp:11:26: note: not vectorized: not enough data-refs in basic block.
+part1/src/transpose.cpp:10:35: note: not consecutive access _22 = *_32;
+part1/src/transpose.cpp:10:35: note: not consecutive access *_23 = _22;
+part1/src/transpose.cpp:10:35: note: not vectorized: no grouped stores in basic block.
+part1/src/transpose.cpp:10:35: note: not consecutive access _81 = *_76;
+part1/src/transpose.cpp:10:35: note: not consecutive access *_80 = _81;
+part1/src/transpose.cpp:10:35: note: not vectorized: no grouped stores in basic block.
+part1/src/transpose.cpp:10:9: note: not consecutive access *_61 = _60;
+part1/src/transpose.cpp:10:9: note: not consecutive access _60 = *_65;
+part1/src/transpose.cpp:10:9: note: not vectorized: no grouped stores in basic block.
+part1/src/transpose.cpp:9:31: note: not vectorized: not enough data-refs in basic block.
+part1/src/transpose.cpp:14:1: note: not vectorized: not enough data-refs in basic block.
+part1/src/transpose.cpp:11:32: note: not vectorized: not suitable for strided load *_34 = _35;
+part1/src/transpose.cpp:11:32: note: bad data references.
+part1/src/transpose.cpp:10:35: note: Unknown alignment for access: *_34
+part1/src/transpose.cpp:10:35: note: Unknown misalignment, naturally aligned
+part1/src/transpose.cpp:10:35: note: not ssa-name.
+part1/src/transpose.cpp:10:35: note: use not simple.
+part1/src/transpose.cpp:10:35: note: not ssa-name.
+part1/src/transpose.cpp:10:35: note: use not simple.
+part1/src/transpose.cpp:10:35: note: can't use a fully-masked loop because an access isn't contiguous.
+part1/src/transpose.cpp:10:35: note: loop vectorized
+part1/src/transpose.cpp:10:35: note: loop with 2 iterations completely unrolled (header execution count 58004845)
+part1/src/transpose.cpp:9:31: note: not consecutive access n.0_4 = MEM[(struct  *).paral_data_param_1(D)].n;
+part1/src/transpose.cpp:9:31: note: not vectorized: no grouped stores in basic block.
+part1/src/transpose.cpp:9:31: note: not vectorized: not enough data-refs in basic block.
+part1/src/transpose.cpp:9:31: note: not vectorized: not enough data-refs in basic block.
+part1/src/transpose.cpp:9:31: note: not vectorized: not enough data-refs in basic block.
+part1/src/transpose.cpp:11:32: note: not vectorized: not enough data-refs in basic block.
+part1/src/transpose.cpp:11:32: note: not vectorized: not enough data-refs in basic block.
+part1/src/transpose.cpp:11:26: note: not vectorized: no vectype for stmt: vect__35.42_24 = MEM[(const double *)vectp.40_43];
+ scalar_type: const vector(4) double
+part1/src/transpose.cpp:11:26: note: not consecutive access *ivtmp_60 = _59;
+part1/src/transpose.cpp:11:26: note: not consecutive access *ivtmp_71 = _72;
+part1/src/transpose.cpp:11:26: note: not consecutive access *ivtmp_74 = _75;
+part1/src/transpose.cpp:11:26: note: not consecutive access *ivtmp_16 = _61;
+part1/src/transpose.cpp:11:26: note: not vectorized: no grouped stores in basic block.
+part1/src/transpose.cpp:11:26: note: not vectorized: not enough data-refs in basic block.
+part1/src/transpose.cpp:10:35: note: not consecutive access *_34 = _35;
+part1/src/transpose.cpp:10:35: note: not consecutive access _35 = *_30;
+part1/src/transpose.cpp:10:35: note: not vectorized: no grouped stores in basic block.
+part1/src/transpose.cpp:10:35: note: not consecutive access _87 = *_82;
+part1/src/transpose.cpp:10:35: note: not consecutive access *_86 = _87;
+part1/src/transpose.cpp:10:35: note: not vectorized: no grouped stores in basic block.
+part1/src/transpose.cpp:10:9: note: not consecutive access *_56 = _55;
+part1/src/transpose.cpp:10:9: note: not consecutive access _55 = *_64;
+part1/src/transpose.cpp:10:9: note: not vectorized: no grouped stores in basic block.
+part1/src/transpose.cpp:9:31: note: not vectorized: not enough data-refs in basic block.
+part1/src/transpose.cpp:9:31: note: not vectorized: not enough data-refs in basic block.

@@ -1,0 +1,900 @@
+### round=0 clang_unroll n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_unroll n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=4096 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_o3 n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o3 n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_graphite n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_native n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=1024 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o3 n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_unroll n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_novec n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_unroll n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_novec n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=1024 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=64 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_o3 n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o3 n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_o3 n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_unroll n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_graphite n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_novec n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_native n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_graphite n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_unroll n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_native n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_native n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=8192 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_unroll n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_native n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_native n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_native n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o3 n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_novec n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o1 n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_o3 n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_graphite n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_graphite n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o2_native n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_native n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_unroll n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_native n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_o3 n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=64 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=8192 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_auto_parallel n=256 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=256 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_novec n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_native n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 mkl n=4096 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 gcc_unroll n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_unroll n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=0 clang_o3 n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_native n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_unroll n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_native n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_novec n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_o3 n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_graphite n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_novec n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=64 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_novec n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_novec n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_unroll n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_unroll n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_native n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_unroll n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=64 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_native n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=256 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o3 n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_unroll n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_graphite n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_novec n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=4096 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_o3 n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_unroll n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_o3 n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_o3 n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_unroll n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=1024 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_unroll n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o1 n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_graphite n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=1024 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 mkl n=8192 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o3 n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_graphite n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o3 n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o3 n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_unroll n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_native n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_graphite n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_native n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_native n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_unroll n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=8192 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_native n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=4096 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o3 n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_auto_parallel n=256 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_o2_native n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 gcc_native n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_o3 n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=1 clang_native n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_novec n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 mkl n=8192 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_native n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o2_native n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o2_native n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_novec n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_unroll n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 mkl n=256 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_native n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_auto_parallel n=64 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_unroll n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o3 n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_unroll n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_graphite n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_graphite n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o3 n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_native n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_native n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_o3 n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o1 n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_novec n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_auto_parallel n=4096 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_native n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_native n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o1 n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o3 n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_novec n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_o3 n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_graphite n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o2_native n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_graphite n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o3 n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_o3 n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 mkl n=64 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_unroll n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_unroll n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o1 n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_unroll n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_unroll n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_native n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_unroll n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_unroll n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o2_native n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_graphite n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o2_native n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 mkl n=4096 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_native n=4096 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_o3 n=256 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o1 n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_auto_parallel n=8192 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_auto_parallel n=256 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o1 n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_unroll n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_auto_parallel n=1024 cpus=0,2,4,6,8,10 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 6
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_native n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_o3 n=8192 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 mkl n=1024 cpus=2 exit=0
+# backend: Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications; code_path=AVX2; mkl_get_max_threads=1
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_native n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 gcc_novec n=1024 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+
+### round=2 clang_o3 n=64 cpus=2 exit=0
+# backend: native kernel (transpose.cpp)
+# threads_requested: 1
+# steady_clock period: 1/1000000000 s, is_steady=1
+

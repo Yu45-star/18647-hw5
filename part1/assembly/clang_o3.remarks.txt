@@ -1,0 +1,5 @@
+part1/src/transpose.cpp:10:9: remark: the cost-model indicates that vectorization is not beneficial [-Rpass-missed=loop-vectorize]
+   10 |         for (std::size_t j = 0; j < n; ++j) {
+      |         ^
+part1/src/transpose.cpp:10:9: remark: the cost-model indicates that interleaving is not beneficial [-Rpass-missed=loop-vectorize]
+part1/src/transpose.cpp:10:9: remark: unrolled loop by a factor of 4 with run-time trip count [-Rpass=loop-unroll]

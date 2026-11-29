@@ -1,0 +1,4 @@
+round 0 start: 10:52:57 up 47 days, 21:17,  9 users,  load average: 3.33, 2.99, 3.48
+round 0 end:   10:56:30 up 47 days, 21:21,  9 users,  load average: 5.37, 4.21, 3.87
+round 1 start: 10:56:30 up 47 days, 21:21,  9 users,  load average: 5.37, 4.21, 3.87
+round 1 end:   10:59:59 up 47 days, 21:24,  9 users,  load average: 5.95, 4.73, 4.12
