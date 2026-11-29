@@ -21,7 +21,10 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 PLOTS = ROOT / "plots"
 AUTOPAR_ID = "gcc_auto_parallel"
-TIE_TOLERANCE = 0.03   # within 3% of the best geomean => prefer simpler flags
+# Within 1% of the best geomean => prefer simpler flags. (A 3% band was tried
+# first; on the ece000 pilot it was wide enough to select a variant slower than
+# the -O1 baseline, because all serial variants lie within run-to-run noise.)
+TIE_TOLERANCE = 0.01
 
 
 def load_raw(run_dir: Path) -> pd.DataFrame:
