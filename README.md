@@ -1,6 +1,9 @@
 # 18-647 HW5 — Matrix Transpose: Performance and Productivity
 
-Status: Part 1 (dense transpose) is in progress. Parts 2 and 3 are not started yet.
+Status:
+- Part 1 (dense transpose) is complete; see `part1/analysis.md` and `plots/plot-part1.pdf`.
+- Part 2 (sparse CSR transpose) is implemented and tested locally; ece000 measurements are pending.
+- Part 3 is not started yet.
 
 ## Part 1 — build and test
 
@@ -36,9 +39,29 @@ python part1/scripts/analyze.py final part1/results/final_<stamp>     # -> plots
 
 On macOS, `make part1-compiler part1-test part1-asan` builds and checks the portable `local_*` variants. It does not build MKL or OpenMP.
 
+## Part 2 — sparse CSR transpose (ece000)
+
+```bash
+source setup_env.sh
+make part2-probe part2-all part2-test part2-assembly
+python part2/scripts/run_benchmark.py --mode smoke
+python part2/scripts/run_benchmark.py --mode pilot
+python part2/scripts/analyze.py select $(ls -d part2/results/pilot_* | tail -1)
+python part2/scripts/run_benchmark.py --mode final --parallel --stage-dir /tmp/$USER/hw5
+python part2/scripts/analyze.py final $(ls -d part2/results/final_* | tail -1)   # -> plots/plot-part2.pdf
+```
+
+Single run: `./build/part2/gcc_o1 --size 1024 --density 0.01 --seed 42 --header`, or `--test` for the correctness suite.
+
+- **Input.** The input matrix is generated deterministically by a portable SplitMix64-based generator: every row gets ⌊K/n⌋ or ⌊K/n⌋+1 nonzeros, where K = round(density·n²). Every method receives the same input, which is checked through `input_hash`.
+- **Correctness.** The scripts require every method to produce an identical canonical output (`output_hash`).
+- **Metric.** Effective bandwidth counts one CSR read plus one CSR written: 2·(12·nnz + 4·(n+1)) bytes per transpose.
+- **Timing.** Every method uses the same per-call timing. MKL's output-handle destruction happens outside the timed interval; its internal output allocation happens inside it.
+
 ## Layout
 
 - `part1/src/` — kernel (`transpose.cpp`), MKL wrapper (`transpose_mkl.cpp`), harness (`benchmark.cpp`) and helpers
+- `part2/src/` — CSR scan kernel (`transpose.cpp`), MKL Inspector-Executor wrapper (`transpose_mkl.cpp`), CSR generator/reference/validation (`csr.hpp`) and harness
 - `part1/assembly/` — generated assembly and compiler remarks
 - `part1/results/` — raw measurements and metadata
 - `plots/` — `plot-part1.pdf`

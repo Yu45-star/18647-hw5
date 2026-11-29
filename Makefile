@@ -141,6 +141,8 @@ $(B1)/asan: $(SRC1)/transpose.cpp $(SRC1)/benchmark.cpp $(SRC1)/backend_native.c
 help:
 	@echo "Targets: part1-baseline part1-compiler part1-mkl part1-all part1-test"
 	@echo "         part1-asan part1-assembly part1-variants part1-probe clean"
+	@echo "         part2-baseline part2-compiler part2-mkl part2-all part2-test"
+	@echo "         part2-asan part2-assembly part2-variants part2-probe"
 	@echo "Platform: $(UNAME_S); variants: $(VARIANTS)"
 
 part1-baseline: $(B1)/$(BASELINE)
@@ -177,6 +179,86 @@ part1-probe:
 	   echo "polly (-mllvm -polly): $(if $(POLLY_OK),available,NOT available)"; \
 	   echo "icpx: $(if $(ICPX_OK),$$(command -v $(CXX_ICPX)),NOT found)"; \
 	   echo "variants: $(VARIANTS)"; } | tee $(RES1)/flag_probe.txt
+
+# ===========================================================================
+# Part 2: sparse CSR transpose. Same variant registry and flag conventions as
+# Part 1; the kernel TU (transpose.cpp) gets the variant flags, the harness
+# TUs get HARNESS_OPT. Part 1 rules above are unchanged.
+# ===========================================================================
+B2    := $(BUILD)/part2
+SRC2  := part2/src
+ASM2  := part2/assembly
+RES2  := part2/results
+HDRS2 := $(SRC2)/transpose.hpp $(SRC2)/backend.hpp $(SRC2)/csr.hpp $(SRC2)/bench_util.hpp
+GCC_DIAG2 := $(GCC_DIAG) -fopt-info-loop-missed
+
+define variant_rule_p2
+$(B2)/$(1): $(SRC2)/transpose.cpp $(SRC2)/benchmark.cpp $(SRC2)/backend_native.cpp $(HDRS2) Makefile
+	@mkdir -p $(B2)/obj/$(1)
+	$(CXX_$(1)) $(COMMON) $(KFLAGS_$(1)) -c $(SRC2)/transpose.cpp -o $(B2)/obj/$(1)/transpose.o
+	$(CXX_$(1)) $(COMMON) $(HARNESS_OPT) -c $(SRC2)/benchmark.cpp -o $(B2)/obj/$(1)/benchmark.o
+	$(CXX_$(1)) $(COMMON) $(HARNESS_OPT) -c $(SRC2)/backend_native.cpp -o $(B2)/obj/$(1)/backend_native.o
+	$(CXX_$(1)) $(B2)/obj/$(1)/transpose.o $(B2)/obj/$(1)/benchmark.o $(B2)/obj/$(1)/backend_native.o $(LFLAGS_$(1)) -o $$@
+
+$(ASM2)/$(1).s: $(SRC2)/transpose.cpp $(SRC2)/transpose.hpp Makefile
+	@mkdir -p $(ASM2)
+	$(CXX_$(1)) $(COMMON) $(KFLAGS_$(1)) -S -fno-asynchronous-unwind-tables \
+	  $(if $(filter gcc,$(FAMILY_$(1))),$(GCC_DIAG2) $(if $(findstring parallelize,$(KFLAGS_$(1))),-fdump-tree-parloops-details -dumpbase $(ASM2)/$(1).cpp),$(CLANG_DIAG) -fsave-optimization-record -foptimization-record-file=$(ASM2)/$(1).opt.yaml) \
+	  $(SRC2)/transpose.cpp -o $$@ 2> $(ASM2)/$(1).remarks.txt
+	@echo "$(CXX_$(1)) $(COMMON) $(KFLAGS_$(1)) -S $(SRC2)/transpose.cpp" > $(ASM2)/$(1).cmd.txt
+endef
+$(foreach v,$(VARIANTS),$(eval $(call variant_rule_p2,$(v))))
+
+VARIANT_BINS2 := $(addprefix $(B2)/,$(VARIANTS))
+
+$(B2)/mkl: $(SRC2)/transpose_mkl.cpp $(SRC2)/benchmark.cpp $(HDRS2) Makefile
+	@if [ "$(UNAME_S)" != "Linux" ]; then echo "MKL target is Linux-only (ece000)"; exit 1; fi
+	@if [ -z "$(MKLROOT)" ]; then echo "MKLROOT is not set: run 'source setup_env.sh' first"; exit 1; fi
+	@mkdir -p $(B2)/obj/mkl
+	$(MKL_CXX) $(COMMON) $(HARNESS_OPT) $(MKL_INC) -c $(SRC2)/transpose_mkl.cpp -o $(B2)/obj/mkl/transpose_mkl.o
+	$(MKL_CXX) $(COMMON) $(HARNESS_OPT) -c $(SRC2)/benchmark.cpp -o $(B2)/obj/mkl/benchmark.o
+	$(MKL_CXX) $(B2)/obj/mkl/transpose_mkl.o $(B2)/obj/mkl/benchmark.o $(MKL_LIBS) -o $@
+
+$(B2)/asan: $(SRC2)/transpose.cpp $(SRC2)/benchmark.cpp $(SRC2)/backend_native.cpp $(HDRS2) Makefile
+	@mkdir -p $(B2)
+	$(ASAN_CXX) $(STD) $(WARN) $(ASAN_FLAGS) $(SRC2)/transpose.cpp $(SRC2)/benchmark.cpp $(SRC2)/backend_native.cpp -o $@
+
+.PHONY: part2-baseline part2-compiler part2-mkl part2-all part2-test part2-asan \
+        part2-assembly part2-variants part2-probe
+
+part2-baseline: $(B2)/$(BASELINE)
+part2-compiler: $(VARIANT_BINS2)
+part2-mkl: $(B2)/mkl
+part2-all: part2-compiler $(if $(filter Linux,$(UNAME_S)),part2-mkl)
+
+# Correctness suite of every built executable (MKL included when built).
+part2-test: part2-compiler
+	@set -e; for b in $(VARIANT_BINS2) $(wildcard $(B2)/mkl); do \
+	  echo "== $$b"; \
+	  if [[ "$$b" == *auto_parallel* ]]; then t=$(AUTOPAR_THREADS); else t=1; fi; \
+	  $$b --test --threads $$t; \
+	done
+
+part2-asan: $(B2)/asan
+	$(B2)/asan --test
+	$(B2)/asan --size 200 --density 0.02 --repeats 2 --warmup 1 --target-ms 1 --method asan --header
+
+part2-assembly: $(addprefix $(ASM2)/,$(addsuffix .s,$(VARIANTS)))
+
+# Machine-readable variant table for part2/scripts/run_benchmark.py.
+part2-variants:
+	@$(foreach v,$(VARIANTS),echo "$(v)|$(CXX_$(v))|$(KFLAGS_$(v))|$(LFLAGS_$(v))|$(THREADS_$(v))|$(B2)/$(v)";)
+	@if [ "$(UNAME_S)" = "Linux" ]; then echo "mkl|$(MKL_CXX)|$(HARNESS_OPT) $(MKL_INC)|$(MKL_LIBS)|1|$(B2)/mkl"; fi
+
+part2-probe:
+	@mkdir -p $(RES2)
+	@{ echo "date: $$(date -u +%Y-%m-%dT%H:%M:%SZ)"; echo "host: $$(hostname)"; \
+	   echo "gcc: $$($(CXX_GCC) --version | head -1)"; \
+	   echo "clang: $$($(CXX_CLANG) --version 2>/dev/null | head -1)"; \
+	   echo "graphite (-floop-nest-optimize): $(if $(GRAPHITE_OK),available,NOT available)"; \
+	   echo "polly (-mllvm -polly): $(if $(POLLY_OK),available,NOT available)"; \
+	   echo "icpx: $(if $(ICPX_OK),$$(command -v $(CXX_ICPX)),NOT found)"; \
+	   echo "variants: $(VARIANTS)"; } | tee $(RES2)/flag_probe.txt
 
 clean:
 	rm -rf $(BUILD)

@@ -84,8 +84,8 @@ class Variant:
         self.threads, self.binary = threads, ROOT / binary
 
 
-def load_variants() -> Dict[str, Variant]:
-    out = subprocess.run(["make", "-s", "part1-variants"], cwd=ROOT, check=True,
+def load_variants(target: str = "part1-variants") -> Dict[str, Variant]:
+    out = subprocess.run(["make", "-s", target], cwd=ROOT, check=True,
                          stdout=subprocess.PIPE, universal_newlines=True).stdout
     variants = {}
     for line in out.splitlines():
@@ -95,7 +95,7 @@ def load_variants() -> Dict[str, Variant]:
         vid, comp, kf, lf, thr, binary = parts
         variants[vid] = Variant(vid, comp, kf.strip(), lf.strip(), int(thr), binary)
     if not variants:
-        raise SystemExit("error: `make part1-variants` returned no variants")
+        raise SystemExit(f"error: `make {target}` returned no variants")
     return variants
 
 
@@ -145,7 +145,8 @@ def choose_cpus(topo, n_par: int) -> Tuple[Optional[int], List[int], Dict[int, L
 
 
 # ------------------------------------------------------------------------ metadata
-def write_metadata(path: Path, args, variants, serial_cpu, par_cpus, extra: Dict[str, str]):
+def write_metadata(path: Path, args, variants, serial_cpu, par_cpus, extra: Dict[str, str],
+                   variants_target: str = "part1-variants"):
     sections = [
         ("date (UTC)", dt.datetime.utcnow().isoformat() + "Z"),
         ("command", " ".join(sys.argv)),
@@ -159,7 +160,7 @@ def write_metadata(path: Path, args, variants, serial_cpu, par_cpus, extra: Dict
         ("env", "\n".join(f"{k}={os.environ.get(k, '')}" for k in
                           ["MKLROOT", "OMP_NUM_THREADS", "MKL_NUM_THREADS", "MKL_DYNAMIC",
                            "OMP_PROC_BIND", "OMP_PLACES", "LD_LIBRARY_PATH"])),
-        ("variants", sh("make -s part1-variants")),
+        ("variants", sh(f"make -s {variants_target}")),
         ("g++ --version", sh("g++ --version | head -1")),
         ("clang++ --version", sh("clang++ --version | head -1")),
     ]

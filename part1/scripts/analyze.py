@@ -200,7 +200,12 @@ def cmd_final(run_dir: Path, out_pdf: Path, logy: bool, title_cpu: str) -> None:
     ax.set_xlabel("Matrix dimension N (N x N doubles)", fontsize=13)
     ax.set_ylabel("Effective bandwidth (GB/s, 1 GB = 1e9 B)", fontsize=13)
     if logy:
+        # Values span ~0.7-60 GB/s; a log axis keeps the ~1 GB/s baseline readable.
+        from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
         ax.set_yscale("log")
+        ax.yaxis.set_major_locator(FixedLocator([0.5, 1, 2, 5, 10, 20, 50, 100]))
+        ax.yaxis.set_minor_locator(NullLocator())
+        ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}"))
     ax.yaxis.grid(True, color="#d9d9d9")
     ax.set_axisbelow(True)
     for side in ("top", "right"):
@@ -211,7 +216,9 @@ def cmd_final(run_dir: Path, out_pdf: Path, logy: bool, title_cpu: str) -> None:
     fig.text(0.01, 0.915, f"Median of {nsamp} samples, min-max bars. {title_cpu}. "
              "Bandwidth = 16*N^2 bytes / time.", fontsize=12, color="#7f7f7f",
              ha="left", va="top")
-    ax.legend(loc="upper right", fontsize=10, frameon=False)
+    # Legend below the plot area, as in the template chart (legendPos = bottom).
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=2, fontsize=10,
+              frameon=False)
     fig.tight_layout(rect=(0, 0, 1, 0.88))
     fig.savefig(out_pdf)
     print(summ.to_string(index=False))
@@ -227,13 +234,14 @@ def main() -> None:
     f = sub.add_parser("final")
     f.add_argument("run_dir", type=Path)
     f.add_argument("--out", type=Path, default=PLOTS / "plot-part1.pdf")
-    f.add_argument("--logy", action="store_true", help="log-scale bandwidth axis")
+    f.add_argument("--linear", action="store_true",
+                   help="linear bandwidth axis (default: log scale)")
     f.add_argument("--cpu-label", default="Intel Xeon E5-2620 v3 (Haswell-EP, 2x6 cores), ece000")
     a = ap.parse_args()
     if a.cmd == "select":
         cmd_select(a.run_dir)
     else:
-        cmd_final(a.run_dir, a.out, a.logy, a.cpu_label)
+        cmd_final(a.run_dir, a.out, not a.linear, a.cpu_label)
 
 
 if __name__ == "__main__":

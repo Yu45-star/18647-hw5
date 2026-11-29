@@ -16,3 +16,6 @@ venv/
 part1/assembly/local_*
 # smoke-run results are scratch; tune/final results are committed
 part1/results/smoke_*/
+# Part 2: macOS development assembly and smoke runs are scratch
+part2/assembly/local_*
+part2/results/smoke_*/
