@@ -2,7 +2,7 @@
 
 Status:
 - Part 1 (dense transpose) is complete; see `part1/analysis.md` and `plots/plot-part1.pdf`.
-- Part 2 (sparse CSR transpose) is implemented and tested locally; ece000 measurements are pending.
+- Part 2 (sparse CSR transpose) is complete; see `part2/analysis.md` and `plots/plot-part2.pdf`.
 - Part 3 is not started yet.
 
 ## Part 1 — build and test

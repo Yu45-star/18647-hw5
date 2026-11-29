@@ -1,6 +1,6 @@
 HW5 Part 2: sparse CSR transpose (density 1%), median effective bandwidth (GB/s = 1e9 B/s, bytes = 2*(12*nnz + 4*(n+1)))
 
-N,"Baseline: GCC -O1 (1 thread)","Best compiler: Clang -O3 -march=native -funroll-loops (1 thread)","Intel MKL mkl_sparse_convert_csr (1 thread)","Compiler auto-parallel attempt: GCC -O3 -march=native -ftree-parallelize-loops=6 (6 threads requested, 1 observed)","Intel MKL mkl_sparse_convert_csr (6 threads)"
+N,"Baseline: GCC -O1 (1 thread)","Best compiler: Clang -O3 -march=native -funroll-loops (1 thread)","Intel MKL sparse convert_csr (1 thread)","Auto-parallel attempt: GCC -O3 -march=native -ftree-parallelize-loops (6 requested, 1 observed)","Intel MKL sparse convert_csr (6 threads)"
 128,0.110516,0.0438054,1.28628,0.0621955,0.454914
 256,0.0396298,0.02569,1.90911,0.0201631,1.0632
 512,0.0347057,0.0473425,1.60854,0.0198329,1.25579

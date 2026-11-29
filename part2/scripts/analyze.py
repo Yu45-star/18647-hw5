@@ -164,11 +164,11 @@ def label_for(row, best: str, base: str) -> str:
     if m == base:
         return f"Baseline: {comp} {flags} ({thr})"
     if m in ("mkl", "mkl_par"):
-        return f"Intel MKL mkl_sparse_convert_csr ({thr})"
+        return f"Intel MKL sparse convert_csr ({thr})"
     if m == AUTOPAR_ID:
         obs = row.get("max_threads_observed")
-        note = f", {int(obs)} observed" if obs == obs and obs is not None else ""
-        return f"Compiler auto-parallel attempt: {comp} {flags} ({thr} requested{note})"
+        note = f"{int(obs)} observed" if obs == obs and obs is not None else "not observed"
+        return f"Auto-parallel attempt: {comp} -O3 -march=native -ftree-parallelize-loops ({t} requested, {note})"
     if m == best:
         return f"Best compiler: {comp} {flags} ({thr})"
     return f"{m}: {comp} {flags} ({thr})"
@@ -218,7 +218,7 @@ def cmd_final(run_dir: Path, out_pdf: Path, logy: bool, cpu_label: str) -> None:
         for n, r in data.iterrows():
             fh.write(f"{n}," + ",".join("" if pd.isna(r[m]) else f"{r[m]:.6g}" for m in methods) + "\n")
 
-    fig, ax = plt.subplots(figsize=(11, 7))
+    fig, ax = plt.subplots(figsize=(11, 7.5))
     x = list(range(len(sizes)))
     markers = ["o", "s", "^", "D", "v", "P", "X"]
     for k, m in enumerate(methods):
@@ -245,12 +245,16 @@ def cmd_final(run_dir: Path, out_pdf: Path, logy: bool, cpu_label: str) -> None:
     rule = "cpu_share" in df_all.columns and not df_all["cpu_share"].isna().all()
     fig.text(0.01, 0.97, "Sparse Matrix Transpose (CSR, double, 32-bit indices)",
              fontsize=20, fontweight="bold", ha="left", va="top")
-    fig.text(0.01, 0.915, (f"Median of >= {nsamp} samples per point (serial time-sliced processes excluded), min-max bars. "
-              if rule else f"Median of {nsamp} samples, min-max bars. ") + f"{cpu_label}.\n"
-             "Effective bytes per transpose = 2 x (12 nnz + 4 (N+1)) (one CSR read + one CSR written).",
-             fontsize=12, color="#7f7f7f", ha="left", va="top", linespacing=1.4)
-    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=2, fontsize=10, frameon=False)
-    fig.tight_layout(rect=(0, 0, 1, 0.85))
+    excl = "; time-sliced serial samples excluded" if rule else ""
+    fig.text(0.01, 0.92, f"Median of >= {nsamp} samples per point, min-max bars{excl}.\n"
+             f"{cpu_label}. Bytes per transpose = 2 x (12 nnz + 4 (N+1)): one CSR read + one written.",
+             fontsize=11.5, color="#7f7f7f", ha="left", va="top", linespacing=1.4)
+    # Legend below the axes (as in the template); fixed margins so long labels
+    # never shrink the plot area.
+    fig.subplots_adjust(left=0.08, right=0.98, top=0.83, bottom=0.27)
+    handles, lbls = ax.get_legend_handles_labels()
+    fig.legend(handles, lbls, loc="lower center", ncol=1, fontsize=10.5, frameon=False,
+               bbox_to_anchor=(0.5, 0.0))
     fig.savefig(out_pdf)
     contention_table(df_all, run_dir)
     cols = ["method", "n", "nnz", "samples", "median_time_s", "median_gbps", "min_gbps", "max_gbps",
